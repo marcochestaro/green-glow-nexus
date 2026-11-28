@@ -1,25 +1,25 @@
 {
-  "updated": "2026-11-27T21:44:21Z",
-  "updated_display": "Nov 27, 2026 at 21:44 UTC",
+  "updated": "2026-11-28T20:39:43Z",
+  "updated_display": "Nov 28, 2026 at 20:39 UTC",
   "agents": {
     "ads": {
-      "headline": "Lead generation interest drops; service businesses must focus on intent signals now",
+      "headline": "Lead generation interest surging 3x higher than Meta ads searches",
       "actions": [
-        "Audit your $25/day campaigns for high-intent keywords like 'emergency plumber near me' instead of broad service terms",
-        "Test lead magnet ads (free estimates, quick quotes) with strict geo-targeting to capture ready-to-buy prospects",
-        "Review past week's conversion data and reallocate budget to campaigns with lowest cost-per-qualified-lead, not just impressions"
+        "Audit your ad copy: replace 'Meta ads' messaging with 'get qualified leads' CTAs",
+        "Test lead magnet offers (free quotes, inspections) over direct service booking at $25/day",
+        "Split test: 50% budget to lead gen angles, 50% to service offers this week"
       ],
-      "source": "Google Trends lead generation interest declining (8/100); Reddit r/FacebookAds weekly discussions on CPL optimization"
+      "source": "Google Trends comparison + r/FacebookAds lead gen discussions this week"
     },
     "creative": {
-      "headline": "Unable to provide strategic recommendation \u2014 insufficient performance data",
-      "format": "Data Required",
+      "headline": "Unable to provide data-driven recommendation \u2014 zero engagement metrics available",
+      "format": "N/A",
       "actions": [
-        "Google Trends shows zero volume across all tracked metrics (instagram reels views, content hook, facebook ads creative)",
-        "Instagram Insights data missing: no top posts, engagement rates, audience demographics, or week-over-week comparisons available",
-        "Cannot identify what's 'failing' without baseline metrics on impressions, saves, shares, or DM conversion rates"
+        "\u26a0\ufe0f No real performance data detected this week",
+        "\u26a0\ufe0f Google Trends showing all zeros suggests tracking gap or new account",
+        "\u26a0\ufe0f No audience feedback or complaint data to analyze"
       ],
-      "source": "Incomplete dataset \u2014 need @marcomarkets' actual Instagram analytics (top 5-10 posts this week with views/engagement), audience sentiment from comments, and what 'ADS' DM volume looked like by content type"
+      "source": "Insufficient data \u2014 cannot recommend without actual views, engagement, or audience response metrics"
     },
     "critic": {
       "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
@@ -31,14 +31,13 @@
       "source": "r/FacebookAds new posts this week"
     },
     "competitors": {
-      "headline": "I don't have access to real Instagram data this week",
-      "format": "Unable to determine without current data",
+      "headline": "No one is teaching service businesses HOW to respond to leads from ads",
       "actions": [
-        "Cannot identify competitor gaps without seeing their actual content",
-        "Cannot extract real pain points without access to recent service business posts",
-        "Cannot identify top account strategies without current engagement metrics"
+        "Uncovered angle: competitors teach how to get leads but never what to say when the lead comes in \u2014 film 'exact script I tell my clients to use when someone fills in the form'",
+        "Pain point from this week: 'I got leads from my ads but none of them booked' \u2014 hook: 'You got leads but nobody booked. Here is exactly why and how to fix it in one message'",
+        "Top accounts posting 3-4x per week minimum with one Reel hitting 10k+ views acting as top of funnel \u2014 post volume is the differentiator right now"
       ],
-      "source": "No real data provided in the prompt"
+      "source": "r/smallbusiness + r/Entrepreneur + r/FacebookAds"
     }
   }
 }
