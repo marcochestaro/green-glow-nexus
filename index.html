@@ -108,6 +108,17 @@ button{font-family:inherit;cursor:pointer}
 .slide-num{font-size:.58rem;font-weight:700;color:#333;margin-bottom:5px}
 .slide-text{font-size:.8rem;color:#94a3b8;line-height:1.65}
 .slide-note{font-size:.68rem;color:#3a3a3a;margin-top:5px;font-style:italic}
+
+.results-section{max-width:560px;margin:0 auto;padding:0 20px 60px}
+.results-label{font-size:.65rem;font-weight:600;text-transform:uppercase;letter-spacing:.08em;color:#333;margin-bottom:10px}
+.result-list{display:flex;flex-direction:column;gap:1px;background:#1a1a1a;border-radius:12px;overflow:hidden}
+.result-row{background:#111;padding:13px 16px;display:flex;align-items:center;gap:12px}
+.result-leads{font-size:1.05rem;font-weight:700;color:#fff;width:48px;flex-shrink:0;line-height:1.1}
+.result-leads-sub{font-size:.52rem;color:#333;display:block;font-weight:400;margin-top:1px}
+.result-info{flex:1;min-width:0}
+.result-note{font-size:.8rem;color:#94a3b8;line-height:1.3;margin-bottom:2px}
+.result-spent{font-size:.62rem;color:#333}
+.result-date{font-size:.6rem;color:#2a2a2a;flex-shrink:0;text-align:right}
 </style>
 </head>
 <body>
@@ -148,6 +159,11 @@ button{font-family:inherit;cursor:pointer}
   <div class="story-list" id="story-list"></div>
 </div>
 
+<div class="results-section">
+  <div class="results-label">Client results</div>
+  <div class="result-list" id="result-list"></div>
+</div>
+
 <script>
 (function(){var d=new Date();var days=['Sunday','Monday','Tuesday','Wednesday','Thursday','Friday','Saturday'];var months=['Jan','Feb','Mar','Apr','May','Jun','Jul','Aug','Sep','Oct','Nov','Dec'];document.getElementById('hero-date').textContent=days[d.getDay()]+', '+months[d.getMonth()]+' '+d.getDate();})();
 
@@ -158,10 +174,10 @@ var SCRIPTS=[
  hook:'The hardest part of running a service business isn’t the work. Every client I talk to is good at the work.',
  caption:'the hardest part of running a service business isn’t the work\n\neverybody i work with is good at what they do\n\nthe hard part is staying busy doing it\n\ngetting consistent clients in the door, week after week, without chasing anyone\n\nthat’s the actual problem. and it’s the one most people don’t figure out until it’s too late.',
  lines:[
-  {time:'Hook',tag:'5s',cls:'hook',text:'The hardest part of running a service business isn’t the work. Every client I talk to is good at the work.'},
-  {time:'Body',tag:'8s',cls:'',text:'The hard part is staying busy doing it. Getting consistent clients in the door week after week without relying on referrals or hoping someone calls.'},
-  {time:'Body',tag:'8s',cls:'',text:'I see it constantly. Someone who’s brilliant at their job, great reviews, happy customers, but they’re slow half the year and scrambling the other half. Because the work is inconsistent.'},
-  {time:'Close',tag:'6s',cls:'',text:'Being good at the job gets you repeat customers. Being visible gets you new ones. You need both.'},
+  {time:’Hook’,tag:’5s’,cls:’hook’,text:’• Everyone you work with is good at the work\n• That\’s not the hard part’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• Hard part: staying busy, consistent clients week after week\n• Not relying on referrals or hoping the phone rings’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• The person who\’s brilliant at the job but slow half the year\n• Great at what they do — just not visible’},
+  {time:’Close’,tag:’6s’,cls:’’,text:’• Being good = repeat customers\n• Being visible = new ones\n• You need both’},
  ]},
 {id:1,funnel:'TOFU',title:'Every service business owner I talk to says the same thing',type:'Talking Head',cta:false,
  film:'Indoor: clean background, good lighting, close to camera. Relaxed and honest. Like you are catching up with someone.',
@@ -169,10 +185,10 @@ var SCRIPTS=[
  hook:'Every service business owner I talk to says the same thing. The phone used to ring. Now it just doesn’t.',
  caption:'every service business owner i talk to says the same thing\n\nthe phone used to ring. now it doesn’t.\n\nit’s not that the work changed. it’s that the way people find you changed.\n\nand if you’re not showing up where they’re looking, someone else is.',
  lines:[
-  {time:'Hook',tag:'5s',cls:'hook',text:'Every service business owner I talk to says the same thing. The phone used to ring. Now it just doesn’t.'},
-  {time:'Body',tag:'8s',cls:'',text:'And it’s not because they got worse at the job. The work is the same. The problem is how people find you has completely changed.'},
-  {time:'Body',tag:'9s',cls:'',text:'Five years ago word of mouth was enough. Now people go straight to their phone, scroll for two seconds, and book whoever shows up. If you’re not in front of them, your competitor is.'},
-  {time:'Close',tag:'6s',cls:'',text:'That’s the whole game now. Not being the best in the area. Being the most visible one.'},
+  {time:’Hook’,tag:’5s’,cls:’hook’,text:’• The phone used to ring\n• Now it just doesn\’t’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• It\’s not the work — that hasn\’t changed\n• The way people find you has completely changed’},
+  {time:’Body’,tag:’9s’,cls:’’,text:’• Five years ago referrals were enough\n• Now: phone out, scroll two seconds, book the first one that shows up\n• If you\’re not there, your competitor is’},
+  {time:’Close’,tag:’6s’,cls:’’,text:’• The game is visibility now\n• Not being the best in the area\n• Being the most visible one’},
  ]},
 {id:2,funnel:'TOFU',title:'Why I turned down a client last month',type:'Talking Head',cta:false,
  film:'Casual, close to camera. Tell it like a story. No energy, just honest.',
@@ -180,10 +196,10 @@ var SCRIPTS=[
  hook:'I turned down a client last month. And it was the right call.',
  caption:'i turned down a client last month\n\nthey wanted ads but had no process to follow up with leads\n\nno one to answer the phone fast. no follow-up plan. nothing.\n\nthe ad gets you the lead. what you do after is what gets you the job.\n\ni only work with people who are ready for both.',
  lines:[
-  {time:'Hook',tag:'5s',cls:'hook',text:'I turned down a client last month. And it was the right call.'},
-  {time:'Body',tag:'8s',cls:'',text:'They wanted to run ads but had no process for what happens after a lead comes in. No one answering the phone fast. No follow-up plan. Nothing.'},
-  {time:'Body',tag:'8s',cls:'',text:'The ad gets you the lead. That part I can handle. But if nobody calls that lead back within 10 minutes, the job goes to whoever does. I’ve seen it happen too many times.'},
-  {time:'Close',tag:'6s',cls:'',text:'Ads work. But only if the whole thing works. I’d rather say no early than watch good leads go nowhere.'},
+  {time:’Hook’,tag:’5s’,cls:’hook’,text:’• Turned down a client last month\n• And it was the right call’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• They wanted ads but had no process after the lead came in\n• No one answering fast — no follow-up plan — nothing’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• The ad gets you the lead — that part I handle\n• Nobody calls back in 10 minutes? The job goes to whoever does\n• Seen it happen too many times’},
+  {time:’Close’,tag:’6s’,cls:’’,text:’• Ads work — but only when the whole thing works\n• Rather say no early than watch good leads go nowhere’},
  ]},
 {id:3,funnel:'TOFU',title:'What I tell every service business owner before we run a single ad',type:'Talking Head',cta:false,
  film:'Outdoor or indoor clean setup. Conversational, like you are giving advice to a friend.',
@@ -191,10 +207,10 @@ var SCRIPTS=[
  hook:'Before I run a single ad for a client, I always say the same thing.',
  caption:'before i run a single ad i always say this\n\nthe ad gets you the lead\n\nwhat you do in the next 10 minutes is what gets you the job\n\ncall fast. know what to say. follow up.\n\nmost people lose the job before the ad even gets a chance to prove itself.',
  lines:[
-  {time:'Hook',tag:'5s',cls:'hook',text:'Before I run a single ad for a client, I always say the same thing.'},
-  {time:'Body',tag:'8s',cls:'',text:'The ad gets you the lead. That’s it. What you do in the next 10 minutes is what actually gets you the job.'},
-  {time:'Body',tag:'9s',cls:'',text:'I’ve seen it so many times. Great ad, solid leads, but the client takes two days to call back and wonders why nothing is converting. The person already booked someone else.'},
-  {time:'Close',tag:'6s',cls:'',text:'Speed is everything. Call within 10 minutes, have something to say, follow up at least three times. That’s where the jobs actually come from.'},
+  {time:’Hook’,tag:’5s’,cls:’hook’,text:’• Before I run a single ad, I always say the same thing’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• The ad gets you the lead — that\’s it\n• What you do in the next 10 minutes gets you the job’},
+  {time:’Body’,tag:’9s’,cls:’’,text:’• Great ad, solid leads — client takes two days to call back\n• Person already booked someone else\n• See it constantly’},
+  {time:’Close’,tag:’6s’,cls:’’,text:’• Call within 10 minutes\n• Have something to say\n• Follow up at least 3 times\n• That\’s where the jobs actually come from’},
  ]},
 {id:4,funnel:'MOFU',title:'The first thing I fix when a new client sends me their ads',type:'Talking Head',cta:false,
  film:'Indoor: good background, tripod, eye level. Direct and confident. Teach it like you have seen it a hundred times.',
@@ -202,10 +218,10 @@ var SCRIPTS=[
  hook:'When a new client sends me their Meta ads the first thing I look at is never the creative.',
  caption:'when a new client sends me their ads the first thing i look at is never the creative\n\ni look at the objective\n\n9 times out of 10 they’re running traffic\n\ntraffic finds people who click. not people who want to book.\n\nswitch it to lead generation. same budget. completely different results.',
  lines:[
-  {time:'Hook',tag:'5s',cls:'hook',text:'When a new client sends me their Meta ads the first thing I look at is never the creative.'},
-  {time:'Body',tag:'9s',cls:'',text:'I look at the campaign objective. And 9 times out of 10 they’re running Traffic. Which sounds right but it’s not. Traffic tells Meta to find people who click links. Not people who want to book a job.'},
-  {time:'Body',tag:'8s',cls:'',text:'Switch it to Lead Generation and you are telling Meta to find people who are ready to take action. Same budget, same ad, completely different result.'},
-  {time:'Close',tag:'5s',cls:'',text:'Check your objective before you change anything else. That’s always where I start.'},
+  {time:’Hook’,tag:’5s’,cls:’hook’,text:’• When a client sends me their ads, first thing I look at isn\’t the creative’},
+  {time:’Body’,tag:’9s’,cls:’’,text:’• I look at the campaign objective\n• 9/10 they\’re running Traffic\n• Traffic = people who click. Not people who want to book’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• Switch to Lead Generation\n• Telling Meta to find people ready to take action\n• Same budget, same ad — completely different result’},
+  {time:’Close’,tag:’5s’,cls:’’,text:’• Check your objective before you change anything else\n• That\’s always where I start’},
  ]},
 {id:5,funnel:'MOFU',title:'What I actually look at when an ad stops performing',type:'Talking Head',cta:false,
  film:'Indoor, direct to camera, confident. Teach it methodically. Like you’re walking someone through your actual process.',
@@ -213,10 +229,10 @@ var SCRIPTS=[
  hook:'When a client tells me their ad stopped working, the problem is almost never what they think it is.',
  caption:'when an ad stops performing the first thing most people do is change the creative\n\nthat’s usually not the problem\n\ni check three things in order: audience fatigue, ad frequency, and the lead form\n\none of those three is almost always the issue\n\nchange the right thing and it’ll start working again.',
  lines:[
-  {time:'Hook',tag:'5s',cls:'hook',text:'When a client tells me their ad stopped working, the problem is almost never what they think it is.'},
-  {time:'Body',tag:'9s',cls:'',text:'First thing most people do is change the creative. New video, new copy, start over. But if the audience has seen your ad too many times, no creative is going to fix that. I check frequency first.'},
-  {time:'Body',tag:'8s',cls:'',text:'Then I look at the audience size. Too small and you burn through it fast. Then the lead form. A complicated form kills conversions even when the ad is working perfectly.'},
-  {time:'Close',tag:'6s',cls:'',text:'Check those three things before you touch the creative. Nine times out of ten the fix is in one of them.'},
+  {time:'Hook',tag:'5s',cls:'hook',text:'• When an ad stops working, the problem is almost never what people think'},
+  {time:'Body',tag:'9s',cls:'',text:'• Most people change the creative first — usually not the issue\n• Check frequency first: if they\'ve seen it too many times, no creative fixes that'},
+  {time:'Body',tag:'8s',cls:'',text:'• Then: audience size (too small = burns fast)\n• Then: lead form (complicated form kills conversions even when the ad works)'},
+  {time:'Close',tag:'6s',cls:'',text:'• Check those three before touching the creative\n• One of them is almost always the fix'},
  ]},
 {id:6,funnel:'BOFU',title:'What the clients I work with who actually scale do differently',type:'Talking Head',cta:true,
  film:'Indoor, clean background. Confident, slow it down. This is the trust video. No pitch energy.',
@@ -224,23 +240,22 @@ var SCRIPTS=[
  hook:'I’ve worked with a lot of service businesses on their Meta ads. The ones who actually scale all have one thing in common.',
  caption:'i’ve worked with a lot of service businesses on meta ads\n\nthe ones who scale aren’t always the ones with the best ads\n\nthey call leads back fast. they follow up. they know their numbers.\n\nthey treat the ad as one part of a strategy, not the whole thing.\n\nDM me "SCALE" if you want to build that for your business.',
  lines:[
-  {time:'Hook',tag:'5s',cls:'hook',text:'I’ve worked with a lot of service businesses on their Meta ads. The ones who actually scale all have one thing in common.'},
-  {time:'Body',tag:'9s',cls:'',text:'It’s not that they have better ads. Some of them have pretty average creative. What they do differently is treat the ad as one part of a strategy, not the whole thing.'},
-  {time:'Body',tag:'8s',cls:'',text:'They call leads back fast. They follow up more than once. They know what they’re spending and what they’re getting back. They’re running a process, not just running ads.'},
-  {time:'CTA',tag:'5s',cls:'cta',text:'If you want to build that for your business, DM me SCALE and we’ll figure out if it makes sense to work together.'},
+  {time:’Hook’,tag:’5s’,cls:’hook’,text:’• Worked with a lot of service businesses on Meta ads\n• The ones who actually scale all have one thing in common’},
+  {time:’Body’,tag:’9s’,cls:’’,text:’• It\’s not better ads — some have average creative\n• They treat the ad as one part of a strategy, not the whole thing’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• Call leads back fast\n• Follow up more than once\n• Know what they\’re spending vs what they\’re getting back\n• They\’re running a process’},
+  {time:’CTA’,tag:’5s’,cls:’cta’,text:’• DM me SCALE if you want to build that for your business’},
  ]},
-,
 {id:7,funnel:'BOFU',title:'I looked at a client account this week. Here is what I found.',type:'Screen Record',cta:true,
  film:'Screen record your Meta Ads Manager. Walk through it slowly. Blur the client name. Talk over it like you are explaining to a friend.',
  ost:'"what’s actually happening in a real ad account"',
  hook:'I pulled up a client account this week and want to show you exactly what I was looking at.',
  caption:'pulled up a client account this week\n\nshowing you exactly what i look at and why\n\nmost people never see inside a real account\n\nthis is what it actually looks like when things are working\n\nDM me "SCALE" if you want me to look at yours.',
  lines:[
-  {time:'Hook',tag:'5s',cls:'hook',text:'I pulled up a client account this week and want to show you exactly what I was looking at.'},
-  {time:'Body',tag:'9s',cls:'',text:'First thing I check is the cost per lead. Not just the number, but whether it’s trending up or down over the last 7 days. If it’s creeping up it usually means audience fatigue or the creative is getting stale.'},
-  {time:'Body',tag:'8s',cls:'',text:'Then I look at the lead form completion rate. A lot of people get clicks but the form drops off. That tells me the form is too long or asking for too much too early.'},
-  {time:'Body',tag:'6s',cls:'',text:'These two numbers tell me more than anything else in the account.'},
-  {time:'CTA',tag:'5s',cls:'cta',text:'DM me SCALE if you want me to take a look at yours.'},
+  {time:’Hook’,tag:’5s’,cls:’hook’,text:’• Pulled up a client account this week\n• Want to show you exactly what I was looking at’},
+  {time:’Body’,tag:’9s’,cls:’’,text:’• Cost per lead — not just the number\n• Is it trending up or down over 7 days?\n• Creeping up = audience fatigue or creative going stale’},
+  {time:’Body’,tag:’8s’,cls:’’,text:’• Lead form completion rate\n• Getting clicks but form drops off = too long, asking too much too early’},
+  {time:’Body’,tag:’6s’,cls:’’,text:’• These two numbers tell me more than anything else in the account’},
+  {time:’CTA’,tag:’5s’,cls:’cta’,text:’• DM me SCALE if you want me to take a look at yours’},
  ]},
 ];
 
@@ -286,7 +301,7 @@ function mkLines(lines,ver){
   return '<div class="lines">'+filterLines(lines,ver).map(function(l){
     return '<div class="line">'
       +'<div class="lmeta"><span class="lseg">'+l.time+'</span>'+(l.tag?'<span class="ldur">'+l.tag+'</span>':'')+'</div>'
-      +'<div class="lbub '+l.cls+'">'+l.text
+      +'<div class="lbub '+l.cls+'">'+l.text.replace(/\n/g,'<br>')
       +'<br><button class="cbtn" onclick="cpText(this,'+JSON.stringify(l.text)+')">Copy</button>'
       +'</div></div>';
   }).join('')+'</div>';
@@ -451,6 +466,38 @@ function toggleStoryDone(){
   if(btn){btn.className='abtn abtn-done'+(schecks[curStory]?' on':'');btn.textContent=schecks[curStory]?'Posted ✓':'Mark as Posted';}
   buildStoryList();
 }
+
+var RESULTS=[
+{date:'Jul 24',leads:256,spent:'$2,155',note:'$18,000+ revenue in under 60 days'},
+{date:'Sep 10',leads:244,spent:'$2,039',note:'60% conversion rate on leads'},
+{date:'Oct 22',leads:187,spent:'$2,023',note:'What\'s slow season?'},
+{date:'Jul 5', leads:130,spent:'$640', note:'$640 converted into $8k+'},
+{date:'Sep 28',leads:128,spent:'$1,640',note:'High performing campaign'},
+{date:'Jul 17',leads:97, spent:'$733', note:'Got so booked they had to pause — $7k+ in new bookings'},
+{date:'Aug 17',leads:72, spent:'$1,040',note:'4-6x ROAS'},
+{date:'Nov 3', leads:82, spent:'$973', note:'Year round consistency'},
+{date:'May 2', leads:49, spent:'$314', note:'49 leads'},
+{date:'Jun 24',leads:39, spent:'$253', note:'$253 in, $2,000+ out'},
+{date:'Jun 10',leads:34, spent:'$168', note:'$168 spent — $1.5k+ in revenue'},
+{date:'Jun 17',leads:30, spent:'$144', note:'$144 spent — 30 leads'},
+{date:'May 29',leads:13, spent:'$75',  note:'Detailing client — results in under a week'},
+];
+(function(){
+  var el=document.getElementById('result-list');
+  if(!el)return;
+  RESULTS.forEach(function(r){
+    var row=document.createElement('div');
+    row.className='result-row';
+    row.innerHTML=
+      '<div class="result-leads">'+r.leads+'<span class="result-leads-sub">leads</span></div>'
+      +'<div class="result-info">'
+      +'<div class="result-note">'+r.note+'</div>'
+      +'<div class="result-spent">'+r.spent+' spent</div>'
+      +'</div>'
+      +'<div class="result-date">'+r.date+'</div>';
+    el.appendChild(row);
+  });
+})();
 </script>
 </body>
 </html>
