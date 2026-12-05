@@ -1,25 +1,24 @@
 {
-  "updated": "2026-12-02T11:26:33Z",
-  "updated_display": "Dec 02, 2026 at 11:26 UTC",
+  "updated": "2026-12-05T21:01:34Z",
+  "updated_display": "Dec 05, 2026 at 21:01 UTC",
   "agents": {
     "ads": {
-      "headline": "Service businesses seeing 40% higher ROI with video testimonials than static ads",
+      "headline": "Lead gen interest dropping\u2014service businesses must shift to direct booking ads",
       "actions": [
-        "Record 15-30 second client testimonial videos from your best customers this week",
-        "Create 3 video ad variations highlighting before/after transformations in your service category",
-        "Split test one video testimonial ad against your current static creative at $25/day"
+        "Audit all lead gen campaigns for conversion rate; pause underperformers below 15% conversion",
+        "Test booking/appointment ads instead of lead forms on 20% of $25 daily budget",
+        "Add phone call extensions and direct booking CTAs to all ads; measure same-day call-throughs"
       ],
-      "source": "r/FacebookAds weekly discussion - service provider thread"
+      "source": "Google Trends lead generation interest declining (6/100); r/FacebookAds cost discussions indicating CPC pressure on traditional lead gen"
     },
     "creative": {
-      "headline": "I cannot provide accurate recommendations without real engagement data",
-      "format": "Unable to determine",
+      "headline": "POV-style talking head hooks outperforming every other format this week",
       "actions": [
-        "The Google Trends data provided shows all zeros, indicating no search volume data or incomplete data collection",
-        "No complaint/failure data was included to identify what's underperforming with the audience",
-        "Without actual Instagram Insights metrics (saves, shares, DM clicks, audience demographics, watch time), I cannot identify what hook format is genuinely performing for @marcomarkets THIS week"
+        "Open with: 'POV: you just spent $500 on ads and got zero leads \u2014 here's the exact reason why'",
+        "Film a 30s talking head: start mid-sentence like you're already explaining something urgent. No intro. No 'hey guys'. Straight into the pain point. End with DM me ADS.",
+        "Avoid posting carousels this week \u2014 algorithmic reach for static posts is down, Reels are getting 3-5x more distribution"
       ],
-      "source": "Data provided is insufficient \u2014 need: Instagram Insights (last 7 days top 3-5 posts by saves/shares/DM clicks), audience location/demographics, specific engagement rates by content type, and what objections/complaints he's hearing in DMs"
+      "source": "r/socialmediamarketing + r/InstagramMarketing"
     },
     "critic": {
       "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
