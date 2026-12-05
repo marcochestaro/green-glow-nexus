@@ -247,6 +247,17 @@ var SCRIPTS=[
   {"time": "Point 3", "tag": "7s", "cls": "", "text": "• What they all had in common before launch"},
   {"time": "CTA", "tag": "5s", "cls": "cta", "text": "• follow @marcomarkets if you run a service business and want to scale past $5k-$50k a month with meta ads"},
  ]},
+{id:7,funnel:"TOFU",title:"Why I keep running ads in slow season",type:"Talking Head",cta:false,
+ film:"Camera mounted, direct and calm. Hold your phone up to show the screenshot right after the third point. Crop the spend.",
+ ost:"\"everyone pauses their ads in slow season\"",
+ hook:"Everyone pauses their ads in slow season. Here is why I do not.",
+ caps:["slow season is when most businesses go quiet\n\nthat's exactly why it's the best time to be seen", "fewer people advertising, same demand\n\nslow season is the cheap time to test what works\n\nso when busy season hits you scale something proven", "slow season isn't slow if you're the only one still showing up."],
+ lines:[
+  {"time": "Hook", "tag": "5s", "cls": "hook", "text": "• Everyone pauses their ads in slow season. Here is why I do not"},
+  {"time": "Point 1", "tag": "8s", "cls": "", "text": "• Fewer people are advertising but the demand is still there, so you reach the same customers with less competition"},
+  {"time": "Point 2", "tag": "8s", "cls": "", "text": "• Slow season is the cheap time to test, so you scale something proven when busy season hits"},
+  {"time": "Close", "tag": "7s", "cls": "", "text": "• You stay booked and keep your crew. Show the screenshot: 187 leads in what is supposed to be slow season"},
+ ]},
 ];
 var CAP_STORE={};
 SCRIPTS.forEach(function(s){CAP_STORE['cap-modal-'+s.id]=s.caps;});
@@ -309,7 +320,7 @@ function openSheet(id){
 function renderSheet(){
   var s=SCRIPTS[curId];
   var idx=SCRIPTS.indexOf(s)+1;
-  document.getElementById('sh-num').textContent='Script '+idx+' of 7 — '+s.funnel;
+  document.getElementById('sh-num').textContent='Script '+idx+' of '+SCRIPTS.length+' — '+s.funnel;
   var short=durStr(s.lines,'short'),mid=durStr(s.lines,'mid'),full=durStr(s.lines,'full');
   document.getElementById('sh-body').innerHTML=
     '<div class="sh-title">'+s.title+'</div>'
