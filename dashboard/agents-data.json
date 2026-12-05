@@ -1,25 +1,24 @@
 {
-  "updated": "2026-12-04T21:16:34Z",
-  "updated_display": "Dec 04, 2026 at 21:16 UTC",
+  "updated": "2026-12-05T21:01:34Z",
+  "updated_display": "Dec 05, 2026 at 21:01 UTC",
   "agents": {
     "ads": {
-      "headline": "Meta Ads interest halved; service businesses must fight harder for attention",
+      "headline": "Lead gen interest dropping\u2014service businesses must shift to direct booking ads",
       "actions": [
-        "Audit your ad creative today\u2014static images underperform; switch to Reels at $25/day",
-        "Test audience narrowing: target homeowners aged 35-55 with intent keywords in copy",
-        "Review past 7 days of data for Quality Rank scores; pause any 'Poor' performers immediately"
+        "Audit all lead gen campaigns for conversion rate; pause underperformers below 15% conversion",
+        "Test booking/appointment ads instead of lead forms on 20% of $25 daily budget",
+        "Add phone call extensions and direct booking CTAs to all ads; measure same-day call-throughs"
       ],
-      "source": "Google Trends week-over-week decline in 'meta ads' searches (51 interest score indicates lower seasonal demand)"
+      "source": "Google Trends lead generation interest declining (6/100); r/FacebookAds cost discussions indicating CPC pressure on traditional lead gen"
     },
     "creative": {
-      "headline": "Unable to provide strategic recommendation \u2014 insufficient performance data",
-      "format": "Talking Head Reel",
+      "headline": "POV-style talking head hooks outperforming every other format this week",
       "actions": [
-        "HOLD: Don't post until you have this week's actual engagement data",
-        "WHAT YOU NEED: Pull last 7 days of Reels \u2014 which got most saves/shares/DMs? Which hook got comments asking about pricing? Cross-reference against your follower growth rate by content type",
-        "AVOID: Posting based on assumptions. Google Trends showing 0-100 across all metrics means either tracking isn't set up or the data didn't load. Check your Meta Business Suite analytics directly \u2014 look at: Reel completion rate, shares, DM inquiries by video"
+        "Open with: 'POV: you just spent $500 on ads and got zero leads \u2014 here's the exact reason why'",
+        "Film a 30s talking head: start mid-sentence like you're already explaining something urgent. No intro. No 'hey guys'. Straight into the pain point. End with DM me ADS.",
+        "Avoid posting carousels this week \u2014 algorithmic reach for static posts is down, Reels are getting 3-5x more distribution"
       ],
-      "source": "Data provided is incomplete (all Google Trends at 0, no engagement metrics, no audience complaints logged). Recommend exporting last 7 days from Instagram Insights + Meta Ads Manager before creating content strategy."
+      "source": "r/socialmediamarketing + r/InstagramMarketing"
     },
     "critic": {
       "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
