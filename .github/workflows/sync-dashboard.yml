@@ -5,6 +5,7 @@ on:
     branches: [main]
     paths:
       - 'dashboard/**'
+      - '.github/workflows/sync-dashboard.yml'
 
 jobs:
   sync:
@@ -31,11 +32,13 @@ jobs:
           git fetch origin gh-pages
           git checkout gh-pages
           cp /tmp/index.html index.html
+          mkdir -p dashboard && cp /tmp/index.html dashboard/index.html
           [ -f /tmp/scripts-data.json ] && cp /tmp/scripts-data.json scripts-data.json || true
           [ -f /tmp/agents-data.json ] && cp /tmp/agents-data.json agents-data.json || true
           [ -f /tmp/miro-boards.json ] && cp /tmp/miro-boards.json miro-boards.json || true
           [ -f /tmp/data.json ] && cp /tmp/data.json data.json || true
           git rm -rq --ignore-unmatch scalable
           git add index.html scripts-data.json agents-data.json miro-boards.json data.json 2>/dev/null || git add index.html
+          git add dashboard/index.html
           git diff --staged --quiet || git commit -m "Auto-sync dashboard to gh-pages $(date -u '+%Y-%m-%d %H:%M UTC')"
           git push --force origin gh-pages
