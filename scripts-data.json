@@ -1,6 +1,6 @@
 {
-  "generated": "2026-11-29T18:27:01Z",
-  "generated_display": "Nov 29, 2026 at 18:27 UTC",
+  "generated": "2026-12-06T18:28:54Z",
+  "generated_display": "Dec 06, 2026 at 18:28 UTC",
   "weeks": [
     {
       "week_of": "2026-07-06",
@@ -9055,31 +9055,437 @@
           "stories": []
         }
       ]
+    },
+    {
+      "week_of": "2026-12-14",
+      "week_of_display": "Dec 14, 2026",
+      "scripts": [
+        {
+          "title": "The campaign objective mistake costing you leads",
+          "overlay": {
+            "line1": "Most service businesses",
+            "line2": "pick the wrong objective"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film at desk or standing in your office. Direct eye contact, relaxed. Lean in slightly when you say 'Traffic' \u2014 make it feel like you're calling out a mistake they're making right now.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "if you're running traffic objective for a plumber or electrician, you're leaving leads on the table. leads objective is the move."
+            },
+            {
+              "label": "B",
+              "text": "traffic gets clicks. leads objective gets qualified phone calls and form submissions. for service businesses, that's literally what you need. not just website visitors."
+            },
+            {
+              "label": "C",
+              "text": "traffic objective = wrong lever for service businesses. leads objective = what actually converts to jobs."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "Most plumbers, electricians, and cleaners I talk to are running their Meta ads on Traffic objective. And honestly, that's the wrong move."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "Traffic gets you clicks. Someone sees your ad, they click it, they land on your page. Cool. But then what? Half of them bounce. No form filled. No call made. Just a click."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "Leads objective is different. Meta's whole job is to show your ad to people who are actually ready to give you their info. Phone number. Email. They're raising their hand. That's a qualified lead, not just a visitor."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "For service businesses, that matters. You don't need a thousand site visitors. You need ten solid leads who actually book. Leads objective finds those people."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "If you're still on Traffic, switch it. Your cost per acquisition and your phone is gonna thank you."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Why your Meta ads aren't generating leads",
+          "overlay": {
+            "line1": "3 mistakes killing your results",
+            "line2": "fix these today"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film in natural light, sitting or standing casually. Direct eye contact with camera. Lean in slightly when delivering each mistake \u2014 make it feel like you're calling out something specific they probably recognize.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "your landing page is terrible. your audience is trash. your conversion tracking is broken. fix these three things first."
+            },
+            {
+              "label": "B",
+              "text": "most service business owners are running ads to pages that don't convert. they're also targeting people who can't afford them. and they have no idea if anyone's actually calling. this is why."
+            },
+            {
+              "label": "C",
+              "text": "leads aren't dead ads are just pointed at the wrong people on the wrong pages"
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "so your Meta ads aren't getting leads. and you're not sure why. yeah, I see this all the time. it's usually one of three things."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "First one \u2014 your landing page sucks. I'm not trying to be harsh, but most service businesses send people to their homepage. That's not a landing page. It's a maze. People land there, they're confused, they leave. You need a page built for the actual offer in your ad. One clear message. One call to action. That's it."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "Second mistake \u2014 you're targeting the wrong people. You're either too broad, or you're guessing at who actually wants your service. A plumber running ads to everyone in a zip code is gonna waste money. You need to target by intent, by behavior, by what they're actually searching for. Otherwise you're just throwing money at people who don't need you."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "And third \u2014 you have no tracking set up. So you don't even know if people are calling. You don't know which ads work. You're flying blind. You need conversion tracking from day one. Phone calls, form submissions, whatever your lead looks like. If you can't measure it, you can't fix it."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "Fix those three things and your results change. It's not complicated. It's just not being done right."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Why service businesses crush Meta ads",
+          "overlay": null,
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Screen Record",
+          "film": "Screen record Meta Ads Manager showing campaign performance metrics, conversion data, and cost-per-lead numbers. Zoom into specific stats (ROAS, CPC, conversion rates) as you explain each point. Keep cursor movement smooth and intentional. Speak naturally, like you're walking a friend through your own account.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "service businesses have higher profit margins and shorter sales cycles. that's why they win on meta ads."
+            },
+            {
+              "label": "B",
+              "text": "e-commerce needs volume to work. service businesses? they need quality leads and a booked calendar. completely different game. meta ads are built for the second one."
+            },
+            {
+              "label": "C",
+              "text": "one booked job pays for weeks of ads. that's the advantage service businesses have."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "if you're running a service business, you're actually in a better position for Meta ads than most people realize."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "here's why \u2014 your margins are way higher. a plumber books one job and that single job might be worth hundreds or even thousands. e-commerce needs to sell dozens of products just to break even on ad spend. you don't have that problem."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "second, your sales cycle is short. someone sees your ad, calls you, you show up this week. boom. done. that fast feedback loop means Meta's algorithm learns what works way quicker, and your ads get cheaper and better over time."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "and third \u2014 you're not competing with millions of other ads in your space like e-commerce is. a window cleaner in Austin isn't competing with window cleaners in New York. you've got local advantage built in. your audience is small and hyper-targeted."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "so if you've got real work to do and you need to fill your schedule, Meta ads are honestly one of the fastest ways to do it."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Why retargeting is your cheapest lead source",
+          "overlay": {
+            "line1": "retargeting",
+            "line2": "cheapest leads"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film at desk or standing, casual setup. Direct eye contact. Lean in slightly when explaining the cost difference \u2014 make it feel like you're sharing something that just clicked for you.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "people who've already seen you are way cheaper to convert than cold traffic. that's just math."
+            },
+            {
+              "label": "B",
+              "text": "retargeting costs less because they already know who you are. they're not cold. they're warm. warm leads = cheaper cost per acquisition every time."
+            },
+            {
+              "label": "C",
+              "text": "your cheapest leads aren't new people. they're people who visited you once and left."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "if you're not retargeting, you're literally leaving your cheapest leads on the table."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "here's the thing \u2014 somebody visits your website or sees your ad, and they leave. they're not ready yet. but they know you exist now. that person is way cheaper to reach again than someone who's never heard of you."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "cold traffic is expensive because you're introducing yourself. you're building trust from zero. retargeting? they already saw you once. they know what you do. now you're just reminding them or giving them a reason to call."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "most of my clients see their cost per lead cut in half, sometimes more, when they actually run retargeting campaigns. it's because you're converting people who already raised their hand."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "stop chasing new people all day. go get the people who already know you."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Why some service businesses scale and others don't",
+          "overlay": {
+            "line1": "scaling vs staying stuck",
+            "line2": "here's the difference"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film in your office or workspace, natural light, sitting or standing casually. Direct eye contact. Let your confidence show \u2014 you've seen this pattern a hundred times.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "the businesses that scale aren't smarter. they just do one thing differently."
+            },
+            {
+              "label": "B",
+              "text": "scaling service businesses have consistent lead flow. stuck ones are always chasing the next tactic. one thing separates them."
+            },
+            {
+              "label": "C",
+              "text": "scaling = consistent lead machine. stuck = always looking for the next thing."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "I've run ads for hundreds of service businesses. The ones that scale to multiple trucks or teams? They're not smarter than the ones stuck at one person. Here's what's actually different."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "The stuck ones are always bouncing between tactics. One month it's Google Local, next month it's Facebook, then they're trying TikTok. They're looking for the magic channel. The scaling ones? They picked one thing and built a system around it."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "The scaling businesses have predictable lead flow. Every week, they know roughly how many calls or inquiries are coming in. The stuck ones have feast or famine. One month they're slammed, the next month they're panicking."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "It's not about working harder or being luckier. It's about treating lead generation like what it actually is \u2014 a business system that needs consistency, testing, and refinement. Not a lottery ticket you buy and hope works."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "The difference between scaling and staying stuck is way simpler than you think. It's just consistency over complexity."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Why broad audiences are killing your results",
+          "overlay": null,
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Screen Record",
+          "film": "Screen record Meta Ads Manager showing audience setup. Click into an audience targeting section, show broad vs. saved audience comparison. Keep cursor movements smooth and deliberate. Talk naturally over it like you're explaining to a friend sitting next to you at a desk.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "broad audiences = throwing darts in the dark. narrow your targeting, watch your cost per lead drop."
+            },
+            {
+              "label": "B",
+              "text": "most service business owners are running ads to everyone within 20 miles. then they wonder why their cost per lead is high. it doesn't have to be that way."
+            },
+            {
+              "label": "C",
+              "text": "your best customers live in specific neighborhoods. target them, not the whole city."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "if you're running ads to everyone within 20 miles of your business, you're leaving money on the table."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "here's the thing \u2014 broad audiences sound good in theory. reach more people, right? but here's what actually happens. you're paying to show ads to people who will never book you."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "maybe they don't have the budget. maybe they're in an apartment complex where your plumber can't service them. maybe they just moved out. but Meta's still charging you to reach them. that kills your numbers."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "the businesses I work with that actually scale? they know exactly where their customers live. specific zip codes. specific neighborhoods. and they build audiences around that. way lower cost per lead."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "tight targeting beats broad reach every time in local service. that's just how it works."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Why agencies fail service businesses",
+          "overlay": {
+            "line1": "The gap between",
+            "line2": "agencies & reality"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film in natural light, sitting or standing casually. Direct eye contact. Lean in slightly when making the main point about what agencies miss. Keep it intimate \u2014 this is a real conversation about a real problem.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "most agencies don't understand service business unit economics. they optimize for vanity metrics instead of actual jobs booked."
+            },
+            {
+              "label": "B",
+              "text": "here's the problem: agencies build campaigns for scale and brand awareness. but a plumber doesn't need 1000 impressions \u2014 they need 3 jobs this week. totally different game."
+            },
+            {
+              "label": "C",
+              "text": "agencies optimize for the wrong things because they don't live with the results."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "most marketing agencies will tank your ad account because they don't understand how service businesses actually make money."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "here's what i mean \u2014 agencies optimize for impressions, clicks, engagement. they're chasing metrics that look good in reports. but you don't need vanity metrics. you need booked jobs."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "a plumber needs three reliable leads a week at a price that works. a window cleaner needs to know their cost per job and make sure it's profitable. agencies don't think like that. they think like e-commerce \u2014 more volume, more velocity."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "when you hire an agency that doesn't get service business math, you end up with cheap leads that don't convert, or no leads at all, and they blame it on your market being 'saturated.'"
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "find someone who actually understands that a job booked is the only metric that matters."
+            }
+          ],
+          "stories": []
+        }
+      ]
     }
   ],
   "scripts": [
     {
-      "title": "The hook formula that works everywhere",
+      "title": "Your offer is killing your ads",
       "overlay": {
-        "line1": "one hook formula",
-        "line2": "three service businesses"
+        "line1": "your offer matters",
+        "line2": "more than your targeting"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film Marco sitting down, casual, natural lighting. Show confidence and ease\u2014this is knowledge he's tested a hundred times. Slight head tilt when making a point. No fancy background needed, just clean and professional.",
+      "film": "Film in natural light, sitting or standing casually. Direct eye contact. Let your hands move naturally when emphasizing points. No background noise. Confident, conversational delivery \u2014 like explaining something to a friend over coffee.",
       "captions": [
         {
           "label": "A",
-          "text": "same hook structure works for plumbers, electricians, cleaners, landscapers, detailers. the formula doesn't change. your market does."
+          "text": "most service businesses are running good ads with bad offers. that's why nothing converts."
         },
         {
           "label": "B",
-          "text": "if your ads aren't stopping the scroll, it's not because your service is bad. it's because the hook isn't built right. here's what actually works across every trade."
+          "text": "your targeting can be perfect, your creative can be fire, but if the offer sucks, people scroll. a strong offer does half the selling for you."
         },
         {
           "label": "C",
-          "text": "one hook formula works for every service business. here's what it is."
+          "text": "the offer is the foundation. everything else just builds on top of it."
         }
       ],
       "lines": [
@@ -9087,57 +9493,57 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "I've run ads for plumbers, window cleaners, HVAC guys, detailers\u2014completely different businesses. and you know what? they all use the exact same hook formula."
+          "text": "your ads aren't converting because your offer is weak. and I see this constantly."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "It starts with the problem your customer is actually feeling right now. Not the service itself\u2014the feeling. A plumber doesn't lead with pipes, he leads with the stress of a burst line at midnight. A detailer doesn't talk about paint correction, he talks about finally driving a car you're not embarrassed to show up in."
+          "text": "most service business owners think good ads = good targeting plus good creative. that's only half the picture. the offer is what actually makes someone say yes instead of scrolling."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "Then you bridge to your solution in one sentence. It's not a pitch\u2014it's just the natural next thought. That problem you just described? Here's how we solve it. Clean. Direct. No fluff."
+          "text": "a vague offer like 'get a free quote' doesn't move people. but 'free inspection plus written estimate, no obligation' \u2014 that's specific. that removes friction. that converts."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "The third part is proof or specificity. How fast do you show up? What's the guarantee? One real detail that makes the offer feel real, not generic."
+          "text": "you can have the right audience, the best creative, the cleanest landing page \u2014 but if the offer doesn't solve a real problem or remove a real objection, the ads just don't work."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "The business doesn't matter. The hook formula stays the same. Problem, solution, proof. Use that structure and you'll stop more scrolls."
+          "text": "spend as much time refining your offer as you do perfecting your ads. it's the foundation for everything else."
         }
       ],
       "stories": []
     },
     {
-      "title": "Why ads don't work (you're doing it wrong)",
+      "title": "Real photos beat stock images 3x over",
       "overlay": {
-        "line1": "Most service owners miss this",
-        "line2": "It costs them thousands"
+        "line1": "Real Job Photos",
+        "line2": "vs Stock Images"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film in your office or home setup, natural light, sitting or standing casually. Direct eye contact with camera. Lean in slightly during the main points to show confidence and conviction.",
+      "film": "Film Marco sitting down, casual, natural lighting. Have him pull out his phone or gesture to show the difference between a stock photo and a real before/after from an actual job. Keep it real and unstaged.",
       "captions": [
         {
           "label": "A",
-          "text": "ads don't fail. targeting does. most service owners run ads to everyone instead of their actual customer."
+          "text": "stock photos kill your click rate. real job photos from your work? that's what actually converts."
         },
         {
           "label": "B",
-          "text": "here's what I see: plumber runs $500 in ads, gets zero leads, says ads don't work. but they're targeting the wrong neighborhood. wrong age group. wrong time of day. ads worked fine \u2014 they just weren't talking to the right person."
+          "text": "people can smell stock photos from a mile away. they want proof you actually do the work. one real before/after photo beats 10 generic images every single time."
         },
         {
           "label": "C",
-          "text": "your ad isn't broken. your targeting is."
+          "text": "real photos get clicked on. stock photos get scrolled past."
         }
       ],
       "lines": [
@@ -9145,54 +9551,54 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "I talk to service business owners all the time who tell me ads don't work. And I'm gonna be honest \u2014 they're not wrong about their experience. But they're wrong about why."
+          "text": "You know what kills your click rate faster than anything? Stock photos. And I'm not exaggerating."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "The ads aren't broken. The targeting is. I see this constantly. A plumber or an electrician or a window cleaner will spend real money on ads, get nothing back, and decide Meta ads just don't work for their business. But here's the thing \u2014 they're showing ads to everyone instead of showing ads to the actual person who needs them."
+          "text": "People scrolling through Facebook or Instagram are trained to spot generic stock images. They know you didn't actually take them. So they keep scrolling."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "You could have the best ad copy in the world, the best offer, beautiful creative \u2014 none of it matters if you're not targeting the right zip code, the right income level, the right time of day, or the right life event. It's like trying to sell heating systems in July. The ad isn't the problem. The timing and the audience are."
+          "text": "Now take a real photo from one of your jobs\u2014a before and after, a crew on site, something messy and real. That photo stops people. Because it's proof you actually do the work."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "The business owners I work with who actually scale? They're not running different ads than everyone else. They're just running them to the right people. And yeah, that takes some strategy and testing. But that's why ads work so well for the ones who get it right."
+          "text": "We've run this test with plumbers, electricians, landscapers, cleaners. Real job photos get clicked three times more than anything polished and fake-looking. It's not even close."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "So before you write off ads, ask yourself \u2014 am I really targeting the right customer, or am I just throwing money at the platform and hoping something sticks?"
+          "text": "So grab your phone, take some photos from your next job, and start using them in your ads. Your click rate will thank you."
         }
       ],
       "stories": []
     },
     {
-      "title": "Why agencies lose service business owners",
+      "title": "Window cleaner: 0 to 11 jobs in 30 days",
       "overlay": null,
       "recCap": 0,
       "recVer": "full",
       "type": "Screen Record",
-      "film": "Screen record Meta Ads Manager while walking through a real campaign setup. Show audience targeting, ad placements, and budget allocation. Speak calmly and point to specific sections as you explain \u2014 make it feel like you're showing a friend what you're actually doing.",
+      "film": "Screen record Meta Ads Manager showing a live campaign for a window cleaning client. Walk through the campaign structure, show the ad creative, and point to the results metrics (11 conversions, cost per lead). Keep it conversational \u2014 click through tabs slowly so viewers can follow. Don't worry about exact numbers being visible, focus on the flow and structure.",
       "captions": [
         {
           "label": "A",
-          "text": "most marketing agencies build campaigns for scale, not for your actual service area. that's why they don't work for plumbers and hvac guys."
+          "text": "this window cleaner had zero leads coming through ads. then we fixed the targeting and the messaging. 11 jobs booked in month one."
         },
         {
           "label": "B",
-          "text": "agencies optimize for clicks and impressions. service businesses need leads in their zip code at the right price. two totally different games.\n\nwhen you're competing on local turf, national playbooks fall apart."
+          "text": "most window cleaners think ads are expensive. this guy thought the same thing. then he saw 11 booked jobs in his first month and realized his real problem wasn't the cost\u2014it was the setup. now he's scaling."
         },
         {
           "label": "C",
-          "text": "agencies think in volume. service businesses think in service areas. that's the gap."
+          "text": "the difference between a failed campaign and 11 booked jobs usually comes down to one thing: audience precision and offer clarity."
         }
       ],
       "lines": [
@@ -9200,57 +9606,57 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "most marketing agencies will tank your ads. not on purpose \u2014 they just don't understand how service businesses actually work."
+          "text": "this window cleaner went from zero booked jobs to eleven in thirty days. here's exactly how we set it up."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "here's the problem. agencies optimize for volume. they're built to scale campaigns fast \u2014 get a ton of impressions, drive clicks, hit metrics. that works great if you're selling courses or dropshipping stuff. but you're a plumber, or an electrician, or a window cleaner. you don't want clicks from three states over. you want leads in your service area."
+          "text": "first thing\u2014the targeting was way too broad. he was running ads to basically anyone in the area. we tightened it. focused on homeowners in neighborhoods that actually convert. That's where the results start."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "so when an agency sets up your campaign, they're using the same playbook they use for everyone. broad targeting, generic messaging, bid strategies that chase volume instead of quality. then you're spending money on people who'll never call you because they're not in your area, or they're not qualified, or they're just not ready."
+          "text": "second, the ad creative wasn't showing results. we switched it to before-and-after footage of actual windows he'd cleaned. people see the transformation, they book. It's simple but it matters way more than you'd think."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "a service business needs hyper-local targeting, messaging that speaks to your actual customers in your actual neighborhood, and a bidding strategy that gets you qualified leads at a price that makes sense for your business. that's a completely different setup than what a volume-focused agency builds."
+          "text": "last thing\u2014we made the offer stupid easy. free estimate, same-day booking, no strings. When someone clicks, they're hitting a form that takes thirty seconds. No friction. That's how you go from clicks to actual jobs on the books."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "the agencies didn't fail you \u2014 they just built the wrong campaign for the wrong business model. service business ads aren't about scale. they're about precision."
+          "text": "most window cleaners think their ads aren't working. Usually it's not the platform. It's the precision of who you're talking to and how easy you make it to say yes."
         }
       ],
       "stories": []
     },
     {
-      "title": "How one plumber cut CPL by 68%",
+      "title": "The offer that makes phones ring",
       "overlay": {
-        "line1": "$120 \u2192 $38",
-        "line2": "cost per lead"
+        "line1": "stop writing boring offers",
+        "line2": "write ones people actually want"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film Marco sitting down, relaxed, direct eye contact. Natural lighting. Can have a desk or just a clean background. Let him lean forward when explaining the specifics \u2014 shows he's invested in the story.",
+      "film": "Film Marco sitting down, casual setup, good lighting on his face. He should gesture naturally when talking about specificity and urgency. Keep it intimate \u2014 like he's talking to one person across a table.",
       "captions": [
         {
           "label": "A",
-          "text": "this plumber was paying $120 per lead. one change dropped it to $38. here's what he did"
+          "text": "people don't call because your offer is boring. they call because it solves their problem right now."
         },
         {
           "label": "B",
-          "text": "most plumbers optimize the wrong thing. this guy fixed his targeting first. cut his cost per lead by more than half. the strategy is simpler than you think"
+          "text": "most service businesses write offers nobody cares about. then they blame the ads. the ads aren't the problem\u2014the offer is. specificity beats hype every single time."
         },
         {
           "label": "C",
-          "text": "targeting beats creative. every time."
+          "text": "your offer needs to solve one problem, have a deadline, and be specific. that's it."
         }
       ],
       "lines": [
@@ -9258,57 +9664,57 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "I had a plumber paying $120 for every single lead. Within two weeks, we got it down to $38. And it wasn't even close to complicated."
+          "text": "most service business owners are getting zero calls because their offer sucks. and they don't even know it."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "He was running broad ads. Right location, right service, but the targeting was way too open. He was getting clicks from people who weren't actually ready to book."
+          "text": "here's what I mean\u2014a plumber running ads saying 'call for a free estimate' isn't an offer. that's just noise. everybody does that. you need something specific. like\u2014free diagnostic and a written quote with a 24-hour price lock. now people know exactly what they're getting."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "So we tightened it. Looked at his best customers \u2014 who they are, where they live, what time they're most likely to call. Then we rebuilt the audience around those signals."
+          "text": "second thing\u2014your offer needs urgency. not fake urgency. real urgency. a landscaper could say 'book your spring cleanup by next Friday and get our soil treatment included.' that's real. there's a reason. people feel it."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "Same ad spend. Same service area. Better leads coming in. Lower cost per lead. It's because we stopped paying for clicks and started paying for the right clicks."
+          "text": "and third\u2014solve one problem in your offer. not three. one. window cleaner? 'streak-free windows or we come back free.' that's it. people know what they're paying for. they know what success looks like. they're way more likely to pick up the phone."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "If your leads are expensive, targeting is usually the first place to fix it. Not creative, not spend. Targeting."
+          "text": "your ads aren't failing because you're not reaching the right people. they're failing because the offer isn't worth calling for. fix that first."
         }
       ],
       "stories": []
     },
     {
-      "title": "How to Structure Your First Meta Ad Campaign",
+      "title": "Referrals are keeping you stuck",
       "overlay": {
-        "line1": "first meta campaign",
-        "line2": "get it right from day one"
+        "line1": "referrals aren't scaling",
+        "line2": "here's why"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film in natural light, sitting or standing casually. Direct eye contact. Use hand gestures when explaining the three structure points \u2014 maybe count them on fingers. Keep energy conversational, not preachy.",
+      "film": "Film in your office or truck cab, natural lighting. Lean in slightly when making the main points\u2014feel conversational, like you're explaining this to someone one-on-one. No cuts, one continuous take.",
       "captions": [
         {
           "label": "A",
-          "text": "most people skip the structure and wonder why their ads flop. don't be that person."
+          "text": "referrals plateau. ads scale. if you want real growth, you need both."
         },
         {
           "label": "B",
-          "text": "your first campaign structure decides if you get leads or waste money. nail these three things and you're ahead of 90% of service business owners running ads."
+          "text": "referrals are great but they're capped by your network size. ads give you unlimited reach. the best service businesses use both together."
         },
         {
           "label": "C",
-          "text": "structure beats creative every single time. get this right first."
+          "text": "referrals plateau. that's just physics."
         }
       ],
       "lines": [
@@ -9316,54 +9722,54 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "Most service business owners throw money at Meta ads without any real structure and then wonder why nothing works. Here's how to actually build your first campaign the right way."
+          "text": "if you're only relying on referrals to grow your service business, you've already hit your ceiling and you probably don't even know it yet."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "First thing \u2014 clarity on who you're talking to. Not just \"people in my area.\" You need to know: Are they homeowners or property managers? Do they call when something breaks or do they plan ahead? What's their income level? The more specific you get here, the better your ads perform."
+          "text": "referrals are amazing when you're small. they're warm, they convert, your friends send you work. but they're finite. your network is only so big. and once you've exhausted it, you plateau hard."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "Second \u2014 funnel setup. You need three things: awareness ads that introduce people to your business, consideration ads that show them why you're different, and conversion ads that turn them into actual leads. Don't skip the awareness part just because you want conversions fast. It doesn't work that way."
+          "text": "ads don't have that ceiling. you can reach thousands of people in your area who need exactly what you do\u2014people who've never heard of you, people who don't know anyone in your network. that's unlimited reach."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "Third \u2014 your offer and landing spot. What's the action you want people to take? Is it a call, a text, booking a free estimate, filling out a form? And where does the click go? A bad landing experience kills everything even if your ads are solid."
+          "text": "the businesses I work with that actually scale? they're not choosing between referrals and ads. they're running both. referrals handle the warm side, ads fill the pipeline every single day."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "Get the structure locked in first, then optimize. That's how you scale without burning money on confusion."
+          "text": "if you want to grow beyond your current circle, you need a system that works when referrals run dry."
         }
       ],
       "stories": []
     },
     {
-      "title": "Why your ad dies after 3 days (and the fix)",
+      "title": "Lead form setup that actually converts",
       "overlay": null,
       "recCap": 0,
       "recVer": "full",
       "type": "Screen Record",
-      "film": "Screen record Meta Ads Manager showing a live campaign. Click through to show ad performance metrics, audience breakdown, and relevance score. Keep cursor movements smooth and deliberate. Talk as if you're walking a friend through your own account \u2014 casual, pointing things out naturally.",
+      "film": "Screen record Meta Ads Manager while walking through a live lead form setup. Show the form builder, field configuration, and instant form toggle. Narrate calmly like you're showing a friend over your shoulder. Keep cursor movements smooth and deliberate.",
       "captions": [
         {
           "label": "A",
-          "text": "your ad isn't bad. your audience just saw it. here's what to do instead"
+          "text": "most people skip this one field. it tanks your conversion rate."
         },
         {
           "label": "B",
-          "text": "this is why your best performing ad stops working after day 3. the fix is simpler than you think. it's about audience saturation \u2014 not creative."
+          "text": "the difference between a lead form that works and one that doesn't usually comes down to field count. less friction = more leads."
         },
         {
           "label": "C",
-          "text": "your ad isn't dying. your audience is just tired of seeing it."
+          "text": "fewer fields, higher conversions. that's it."
         }
       ],
       "lines": [
@@ -9371,57 +9777,57 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "so you launch an ad, it crushes for like three days, then it just flatlines. you're not alone \u2014 this happens to almost every service business I work with. and it's not what you think."
+          "text": "your lead form is probably asking for too much. and I can show you exactly what to cut."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "here's what's actually happening. Meta shows your ad to your audience really fast in the first few days because the algorithm is testing it. it gets good engagement, good CTR, looks solid. but then the people who were gonna respond already have. and you're just showing the same ad to the same people over and over. that's called audience saturation, and it kills performance every time."
+          "text": "so here's the thing \u2014 every field you add drops your conversion rate. it's not magic, it's just friction. people hit that form on mobile, see five questions, and bounce. so we're going to strip this down to what actually matters."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "the fix isn't to pause it and create something totally new. that's what most people do and they waste time and momentum. what you actually do is keep the ad running but expand or refresh your audience. either loosen your targeting to reach new people, or create a second variation of the same ad \u2014 same message, different creative. now you're showing fresh angles to the same pool."
+          "text": "name, phone, and address. that's it. for a plumber, a window cleaner, an electrician \u2014 you need to know who they are, how to reach them, and where they are. everything else can wait until you call them. don't ask about budget, timeline, specific service yet. get the lead first."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "the best part is Meta's already warmed up. your pixel has conversion data. your account has history. so when you scale the audience or add that variation, the results usually come back faster than the first round. you're not starting from zero."
+          "text": "and use Meta's instant form toggle \u2014 it pre-fills the email and phone from their profile if they're logged in. less typing means more people complete it. you're removing barriers, not adding them."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "saturation is predictable. and predictable means you can plan for it. the businesses that scale just know to expect it and have a rotation ready."
+          "text": "this one change \u2014 cutting your form down to three fields \u2014 will shift your cost per lead and increase your volume. test it and watch what happens."
         }
       ],
       "stories": []
     },
     {
-      "title": "Why service businesses quit ads too early",
+      "title": "Why agencies fail service businesses",
       "overlay": {
-        "line1": "Most quit before",
-        "line2": "they see real results"
+        "line1": "The gap between",
+        "line2": "agencies and your business"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film in natural light, sitting or standing casually. Direct eye contact. Lean in slightly when making the key point about the learning curve. Keep energy conversational, not preachy.",
+      "film": "Film in natural light, sitting down or standing casually. Lean in slightly during the hook to create urgency. Keep it intimate \u2014 like you're talking to one business owner across a table.",
       "captions": [
         {
           "label": "A",
-          "text": "the ads aren't broken. you just quit during the learning phase."
+          "text": "most agencies don't understand service business unit economics. they're built for different businesses."
         },
         {
           "label": "B",
-          "text": "most service business owners kill their ads after 2-3 weeks because they haven't seen leads yet. but that's exactly when the system starts working."
+          "text": "agencies optimize for vanity metrics \u2014 clicks, impressions, engagement. service businesses need jobs booked. two completely different games."
         },
         {
           "label": "C",
-          "text": "your ads need time to learn. quitting early is quitting right before the breakthrough."
+          "text": "the problem isn't ads. it's that agencies don't speak your language."
         }
       ],
       "lines": [
@@ -9429,38 +9835,38 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "I see this all the time \u2014 a plumber or window cleaner starts ads, waits two weeks, sees nothing, and kills the whole thing. But here's what they don't understand."
+          "text": "most agencies will tank your ad account because they don't understand how service businesses actually work."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "Meta's algorithm needs data to work. The first week or two, it's literally learning who to show your ads to. It's not broken. It's learning. And yeah, you might not see leads yet."
+          "text": "they're optimizing for clicks and impressions and engagement rates. meanwhile, you're trying to book a plumber or get a window cleaning job scheduled. those are not the same metric."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "But if you shut it down in week two, you never get to week three when the system actually starts finding your ideal customers. You're pulling the plug right before the breakthrough happens."
+          "text": "a general agency doesn't care about your job margin or what a lead is actually worth to you. they're just trying to hit their client volume and move on. your business is one of fifty to them."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "The ones who stick with it past that learning phase? That's when they start seeing actual leads, actual jobs, actual revenue. The ads weren't failing. The owner just quit too early."
+          "text": "service businesses have totally different unit economics than what agencies are trained on. your customer lifetime value matters. your repeat rate matters. the speed of booking matters. none of that fits a standard playbook."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "Give your ads real time to learn. That patience is what separates the businesses that scale from the ones that don't."
+          "text": "when someone actually understands your business model, the results feel completely different."
         }
       ],
       "stories": []
     }
   ],
-  "week_of": "2026-11-30",
-  "week_of_display": "Nov 30, 2026",
+  "week_of": "2026-12-07",
+  "week_of_display": "Dec 07, 2026",
   "ideas": [
     "Why your plumber ads are losing to competitors",
     "The one metric that actually matters in service ads",
@@ -9502,7 +9908,5 @@
     "The real reason your ads stopped working",
     "Why local service businesses need multiple offers",
     "How to position price as a non-issue in ads"
-  ],
-  "ideas_updated": "2026-12-04T07:02:56Z",
-  "ideas_updated_display": "Dec 04, 2026 at 07:02 UTC"
+  ]
 }
