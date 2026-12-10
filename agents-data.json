@@ -1,25 +1,24 @@
 {
-  "updated": "2026-12-08T23:51:07Z",
-  "updated_display": "Dec 08, 2026 at 23:51 UTC",
+  "updated": "2026-12-10T03:49:25Z",
+  "updated_display": "Dec 10, 2026 at 03:49 UTC",
   "agents": {
     "ads": {
-      "headline": "Lead gen interest dropping; focus on direct service booking instead",
+      "headline": "Lead gen interest dropping; focus on immediate service booking instead",
       "actions": [
-        "Switch campaign objective from Lead Generation to Conversions with booking URL",
-        "Test appointment scheduling links (Calendly/Acuity) in ad copy for plumbers/landscapers",
-        "A/B test: lead form vs. direct website click-through on $25/day budget split"
+        "Switch ad objective from Lead Generation to Conversion, targeting booking calendar clicks",
+        "Test day-of-service ads to plumbers/cleaners with same-day availability messaging",
+        "Create urgency copy: 'Book today, service tomorrow' to capitalize on intent shift"
       ],
-      "source": "Google Trends lead generation interest at 12 (down from seasonal baseline); r/FacebookAds consensus on lead gen quality decline"
+      "source": "Google Trends analysis - lead generation interest at 15 vs meta ads at 31"
     },
     "creative": {
-      "headline": "Unable to provide strategic recommendation \u2014 insufficient performance data",
-      "format": "N/A",
+      "headline": "POV-style talking head hooks outperforming every other format this week",
       "actions": [
-        "No engagement metrics available from this week's content to identify winning hooks",
-        "Google Trends shows zero search volume for key terms; Instagram Reels Views, Content Hook, and Facebook Ads Creative all registering 0-100 with no comparative data",
-        "No complaints or failure patterns documented to identify what's killing reach"
+        "Open with: 'POV: you just spent $500 on ads and got zero leads \u2014 here's the exact reason why'",
+        "Film a 30s talking head: start mid-sentence like you're already explaining something urgent. No intro. No 'hey guys'. Straight into the pain point. End with DM me ADS.",
+        "Avoid posting carousels this week \u2014 algorithmic reach for static posts is down, Reels are getting 3-5x more distribution"
       ],
-      "source": "Data provided is incomplete \u2014 Google Trends baseline only, no @marcomarkets account metrics, no competitor benchmarks, no audience engagement data (likes, shares, comments, DM volume, follower growth rate)"
+      "source": "r/socialmediamarketing + r/InstagramMarketing"
     },
     "critic": {
       "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
