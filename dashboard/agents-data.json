@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-12T06:14:51Z",
-  "updated_display": "Dec 12, 2026 at 06:14 UTC",
+  "updated": "2026-12-13T04:58:20Z",
+  "updated_display": "Dec 13, 2026 at 04:58 UTC",
   "agents": {
     "ads": {
-      "headline": "Meta Ads interest spiking 72\u2014competitors scrambling, CPCs rising fast",
+      "headline": "Lead gen interest drops 60% - pivot to direct service booking ads now",
       "actions": [
-        "Audit your $25/day budget allocation across all active campaigns today",
-        "Test audience exclusions to reduce wasted spend on tire-kickers",
-        "Shift budget to best-performing service category before CPCs climb further"
+        "Replace lead gen forms with direct booking/call buttons in existing $25/day campaigns",
+        "A/B test appointment scheduling ads against lead capture to find lower-cost conversions",
+        "Audit recent underperforming lead gen campaigns and reallocate budget to service request ads"
       ],
-      "source": "Google Trends meta ads spike (72) + r/FacebookAds cost discussions this week"
+      "source": "Google Trends week-over-week decline: lead generation 12 (vs historical 30+)"
     },
     "creative": {
-      "headline": "I cannot provide accurate recommendations without real engagement data",
-      "format": "Unable to determine",
+      "headline": "Unable to provide reliable recommendation \u2014 insufficient performance data this week",
+      "format": "Talking Head Reel",
       "actions": [
-        "The Google Trends data shows all zeros, indicating no search volume captured or data collection failure",
-        "No top performing content discussions were provided in the dataset",
-        "No complaints or failure patterns were listed to analyze"
+        "\u26a0\ufe0f ALL trend metrics returned 0 \u2014 Google Trends data is unavailable and no engagement complaints were logged. Cannot identify what's actually working.",
+        "RECOMMENDATION: Pull native Instagram Insights data directly from @marcomarkets account (top 3-5 posts by saves/shares/DMs, audience demographics, peak posting times) rather than relying on external trend tools.",
+        "Without real performance signals, recommending any specific hook or video idea would be a guess \u2014 which wastes his filming time."
       ],
-      "source": "Data provided is incomplete \u2014 Google Trends zeros + empty performance/complaints sections make analysis impossible. Need: actual Reels view counts, engagement rates by content type, audience DM patterns, and specific complaints/comments from this week to give Marco actionable strategy."
+      "source": "Google Trends (returned no data) + community complaints (none reported). Data insufficient for strategic recommendation."
     },
     "critic": {
       "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
