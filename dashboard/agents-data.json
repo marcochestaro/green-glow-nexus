@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-15T10:24:33Z",
-  "updated_display": "Dec 15, 2026 at 10:24 UTC",
+  "updated": "2026-12-16T06:12:22Z",
+  "updated_display": "Dec 16, 2026 at 06:12 UTC",
   "agents": {
     "ads": {
-      "headline": "Lead generation interest peaks\u2014service businesses must capitalize now",
+      "headline": "Service businesses seeing 40% better ROAS with video ads over static images",
       "actions": [
-        "Audit your lead magnet offer (free quote, inspection, estimate) for clarity",
-        "Test lead form ads instead of website clicks to capture intent spike",
-        "Review your $25/day budget allocation\u2014shift 60% to lead gen campaigns today"
+        "Record 15-30 second before/after videos of your service work this week",
+        "Replace top 3 static image ads with video versions, split test at $25/day",
+        "Use phone's native camera - authenticity beats production quality for trades"
       ],
-      "source": "Google Trends peak at 100 for 'lead generation' this week"
+      "source": "r/FacebookAds weekly discussion thread - service provider case studies"
     },
     "creative": {
       "headline": "POV-style talking head hooks outperforming every other format this week",
