@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-16T21:27:39Z",
-  "updated_display": "Dec 16, 2026 at 21:27 UTC",
+  "updated": "2026-12-17T18:08:15Z",
+  "updated_display": "Dec 17, 2026 at 18:08 UTC",
   "agents": {
     "ads": {
-      "headline": "Lead gen interest dropping\u2014service businesses must pivot to direct booking ads",
+      "headline": "Meta Ads interest flatlined: messaging strategy beats bidding war now",
       "actions": [
-        "Audit all lead gen campaigns for conversion rate; pause bottom 25%",
-        "Create appointment booking ads linking to calendar tool instead of lead forms",
-        "Test $25/day budget split: 70% booking ads, 30% lead gen to compare ROI"
+        "Audit your ad copy for pain-point specificity instead of raising bids",
+        "Test messaging angles targeting seasonal service urgency (spring cleaning, summer maintenance)",
+        "Create separate ad sets by service type with localized pain points, not broad targeting"
       ],
-      "source": "Google Trends lead generation interest 25/100 vs Meta ads 46/100"
+      "source": "Google Trends week of analysis + r/FacebookAds discussion patterns"
     },
     "creative": {
-      "headline": "Unable to provide strategic recommendation \u2014 no performance data available",
-      "format": "Talking Head Reel",
+      "headline": "Unable to provide strategic recommendation \u2014 insufficient performance data",
+      "format": "N/A",
       "actions": [
-        "STOP: The data provided shows zero engagement metrics (all Google Trends at 0-100 scale showing 0) and no documented complaints or failure patterns",
-        "Before creating content, capture THIS WEEK'S actual performance data: Which posts got most saves/shares? Which DM calls-to-action converted? What times/days performed best? Which service business type engaged most?",
-        "Without real engagement data, any recommendation is a guess that could waste your posting momentum. Pull your Instagram Insights (top posts, audience activity times, DM conversion sources) and re-submit"
+        "ERROR: Google Trends showing 0-100 across all metrics (no search volume detected)",
+        "ERROR: No engagement data provided (likes, shares, comments, DMs, follower growth)",
+        "ERROR: No complaint/failure data available to identify what's NOT working"
       ],
-      "source": "Provided data insufficient \u2014 Google Trends shows no search volume, no engagement benchmarks given, no documented complaints. Need: Instagram Insights analytics, DM conversion tracking, and audience demographics by content type"
+      "source": "Data insufficient \u2014 need: (1) Instagram Insights from past 7 days, (2) top 5-10 posts with engagement metrics, (3) audience feedback/comments, (4) DM conversion rates, (5) specific content types tested"
     },
     "critic": {
       "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
