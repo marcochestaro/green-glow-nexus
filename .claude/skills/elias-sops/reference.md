@@ -98,3 +98,27 @@ Source: 50-page PDF "Elias_boards_04" (Truss portal boards 04.1-04.11) plus Tele
 - Proof shows only small ad spend; bigger owners say "$10k a month is below where I'm at". Keep the $10k bio (exclude out loud).
 - Looks young: needs more proof and authority before asking for trust.
 - Mechanism "The Booking Method" was named with AI help. Run it by Elias.
+
+## Truss portal: SOP library structure (from Marco's screenshots)
+- Portal has two tabs: Learn (82) and Do (81 SOPs). "Everything we teach on calls, written down once. Each SOP gives the steps, the scripts, real examples and a checklist."
+- Categories in Do: Start here, Foundations & offer, Profiles, Content, YouTube, Outbound & setting, Pre-call & funnels, Sales, Delivery & proof, Team data & AI, Templates & sheets.
+- Foundations & offer has 7 SOPs. FD-01 is "The Foundation Card": write niche, ICP, pain, dream outcome, offer, price, mechanism and positioning line on one page, before sending cold DMs.
+- Not yet read: the individual SOPs, including Outbound & setting, Pre-call & funnels and Sales. Marco may send these.
+
+## Instagram Profile Audit checklist (13 items)
+Need 11 of 13, including every item marked (must), before sending cold DMs from the profile.
+1. (must) Username is firstname.lastname, name field is full name
+2. (must) Profile photo: real, close up, smiling, in the moment, sharp
+3. (must) Bio has location, a complex "I help" line, and a call to action (or none yet)
+4. Bio is under 150 characters, no labels, hype words or emoji walls
+5. (must) Exactly one link, a deep link that opens the long-form video in the YouTube app (or no link until the video is live)
+6. (must) No Linktree, no website, no booking link on a cold profile
+7. (must) Corporate posts, AI images and certificates archived
+8. (must) 9+ posts on the grid, mostly photos of me rated 10/10
+9. 1-2 lead magnet carousels on the grid
+10. 3 pinned reels on the Reels tab: who, why, how
+11. Highlights: Start Here, Results, Life, FAQ (Start Here and FAQ can follow within 3 weeks)
+12. A story posted today
+13. (must) 300+ followers, none bought
+
+Notes: the pins are 3 pinned REELS on the Reels tab (who, why, how). The landing page with VSL must not be linked in the bio (no website or booking link on a cold profile).

@@ -21,3 +21,6 @@ Full plain-text content is in `reference.md` in this folder. Read it before plan
 
 ## Also apply CLAUDE.md
 CTA limit, caption style, no dollar amounts, never "tradies", no em dashes.
+
+## Profile audit (portal checklist)
+See the "Instagram Profile Audit checklist" section in reference.md. Key rules: 3 pinned reels on the Reels tab (who, why, how), 1-2 lead magnet carousels on the grid, no website or booking link in the bio, 11 of 13 items before cold DMs.
