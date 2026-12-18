@@ -1,6 +1,6 @@
 ---
 name: elias-sops
-description: Elias / Truss portal SOPs (boards 04.1-04.11) for building a personal brand and getting service-business clients through content. Use when planning content, profile/bio, highlights, pinned reels, YouTube, trial reels, stories, LinkedIn, lead magnets, or pre-call funnel for @marcomarkets, or when the user says "SOPs", "Elias", or "Truss".
+description: Elias / Truss portal SOPs (boards 04.1-04.11) for building a personal brand and getting service-business clients through content. Use when planning content, profile/bio, highlights, pinned reels, YouTube, trial reels, stories, LinkedIn, lead magnets, or pre-call funnel for @marcochestaro, or when the user says "SOPs", "Elias", or "Truss".
 ---
 
 # Elias SOPs (Truss boards 04.1-04.11)

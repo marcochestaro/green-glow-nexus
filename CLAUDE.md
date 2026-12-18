@@ -1,6 +1,6 @@
 # Marco's Dashboard — Standing Rules
 
-This is @marcomarkets' personal Instagram + Meta ads command center.
+This is Marco Chestaro's personal Instagram + Meta ads command center.
 Every rule below applies permanently. Never break these without Marco explicitly asking.
 
 ---
@@ -16,7 +16,7 @@ Every rule below applies permanently. Never break these without Marco explicitly
 ## Weekly Scripts — Content Rules
 
 ### CTA rule (most important)
-- Max **2 out of 7 videos per week** may have any CTA (pitch, "DM me ADS", "follow @marcomarkets").
+- Max **2 out of 7 videos per week** may have any CTA (pitch, "DM me ADS", "follow @marcochestaro").
 - The script spoken lines and the captions must **always match** — if a caption has no CTA, the script Close must also have no CTA, and vice versa.
 - Non-CTA videos end the script Close with a clean value statement — no ask, no pitch, no "follow".
 - CTA videos: Close line says the CTA, and at least one caption option can include it.

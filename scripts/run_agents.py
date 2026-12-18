@@ -117,7 +117,7 @@ def research_ads():
     if trends:
         context += f"\nGoogle Trends (0-100 interest): {trends}\n"
 
-    result = claude(f"""You are the Meta Ads Strategist for @marcomarkets, a solo operator who runs Meta ads for service businesses (plumbers, window cleaners, landscapers etc) at $25/day budgets.
+    result = claude(f"""You are the Meta Ads Strategist for @marcochestaro, a solo operator who runs Meta ads for service businesses (plumbers, window cleaners, landscapers etc) at $25/day budgets.
 
 Based on this week's real data from Reddit r/FacebookAds and Google Trends, give him ONE sharp strategic finding that's relevant to his work.
 
@@ -168,7 +168,7 @@ def research_creative():
     for p in failing[:5]:
         context += f"- {p['title']}\n"
 
-    result = claude(f"""You are the Creative Strategist for @marcomarkets. He posts daily Instagram content about Meta ads for local service businesses (plumbers, landscapers, window cleaners). His goal is to grow his following and get service business owners to DM him "ADS".
+    result = claude(f"""You are the Creative Strategist for @marcochestaro. He posts daily Instagram content about Meta ads for local service businesses (plumbers, landscapers, window cleaners). His goal is to grow his following and get service business owners to DM him "ADS".
 
 From this week's REAL data, give him:
 1. The single best hook format or content angle performing RIGHT NOW
@@ -213,7 +213,7 @@ def research_critic():
             if p['text']:
                 context += f"  {p['text'][:150]}\n"
 
-    result = claude(f"""You are the Ad Critic for @marcomarkets, who runs Meta ads for local service businesses.
+    result = claude(f"""You are the Ad Critic for @marcochestaro, who runs Meta ads for local service businesses.
 
 Based on the most common Meta ads mistakes and problems people are posting about THIS WEEK, give him one pointed critique he should check in his own work.
 
@@ -271,7 +271,7 @@ def research_competitors():
     for p in fresh[:6]:
         context += f"- {p['title']}\n"
 
-    result = claude(f"""You are the Competitor Intelligence agent for @marcomarkets. He creates Instagram content teaching service businesses how to run Meta ads. His competitors are other marketing educators and agency owners on Instagram.
+    result = claude(f"""You are the Competitor Intelligence agent for @marcochestaro. He creates Instagram content teaching service businesses how to run Meta ads. His competitors are other marketing educators and agency owners on Instagram.
 
 From this week's real data, find him:
 1. A content angle or topic his competitors are NOT covering that his audience desperately needs

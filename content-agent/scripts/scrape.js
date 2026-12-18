@@ -6,7 +6,7 @@ const path = require('path');
 const TOKEN = process.env.APIFY_TOKEN;
 const BASE = 'https://api.apify.com/v2';
 
-const MY_HANDLE = 'marcomarkets';
+const MY_HANDLE = 'marcochestaro';
 const COMPETITORS = ['adsbydann', 'joshhills', 'adsharley', 'badmarketing', 'markbuilds', 'isaiahhgarciaa'];
 
 async function runScraper(usernames, resultsLimit = 50) {
@@ -61,7 +61,7 @@ function rankPosts(posts, username) {
 }
 
 async function main() {
-  console.log('Pulling your posts (@marcomarkets) — this takes ~2 min...');
+  console.log('Pulling your posts (@marcochestaro) — this takes ~2 min...');
   let myPosts = [];
   try {
     const raw = await runScraper([MY_HANDLE], 200);

@@ -2,7 +2,7 @@
 
 ## Who I Am
 - **Name:** Marco
-- **Instagram handle:** @marcomarkets
+- **Instagram handle:** @marcochestaro
 - **Business:** Solo operator running Meta ads for service businesses
 - **Niche:** Window cleaners, auto detailers, plumbers, HVAC, landscapers, painters, roofers, and similar home/trade service businesses
 - **Platforms:** Instagram (primary), cross-post to TikTok + YouTube Shorts

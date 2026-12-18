@@ -6,7 +6,7 @@ const path = require('path');
 const TOKEN = process.env.APIFY_TOKEN;
 if (!TOKEN) { console.error('Missing APIFY_TOKEN'); process.exit(1); }
 
-const ME = 'marcomarkets';
+const ME = 'marcochestaro';
 const COMPETITORS = ['adsbydann','joshhills','adsharley','badmarketing','markbuilds','isaiahhgarciaa'];
 const ALL_HANDLES = [ME, ...COMPETITORS];
 

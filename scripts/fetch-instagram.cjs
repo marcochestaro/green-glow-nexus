@@ -4,7 +4,7 @@ const http = require('http');
 const fs = require('fs');
 const path = require('path');
 
-const ME = 'marcomarkets';
+const ME = 'marcochestaro';
 const COMPETITORS = ['adsbydann','joshhills','adsharley','badmarketing','markbuilds','isaiahhgarciaa'];
 const ALL_HANDLES = [ME, ...COMPETITORS];
 

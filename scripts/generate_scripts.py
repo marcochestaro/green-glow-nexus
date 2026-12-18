@@ -1,7 +1,7 @@
 #!/usr/bin/env python3
 """
 Weekly script generator — runs every Sunday, writes 2 weeks of scripts.
-Each script is tailored for @marcomarkets: Meta ads for local service businesses.
+Each script is tailored for @marcochestaro: Meta ads for local service businesses.
 """
 
 import os, json, requests
@@ -97,7 +97,7 @@ def generate_script(topic, post_type, day_label):
         'Screen Record': 'Screen record of Meta Ads Manager or Instagram. Walk through it as you talk.',
     }.get(post_type, 'Direct to camera.')
 
-    prompt = f"""You are writing Instagram and TikTok content for @marcomarkets — Marco, who runs Meta ads for local service businesses (plumbers, window cleaners, landscapers, HVAC, car detailers, electricians, cleaners). His audience is service business owners who want more leads and want to scale. He works with clients who have real budgets and serious growth goals — not just people testing with pocket change.
+    prompt = f"""You are writing Instagram and TikTok content for @marcochestaro — Marco, who runs Meta ads for local service businesses (plumbers, window cleaners, landscapers, HVAC, car detailers, electricians, cleaners). His audience is service business owners who want more leads and want to scale. He works with clients who have real budgets and serious growth goals — not just people testing with pocket change.
 
 Tone: chill, real, easy to follow. Like a knowledgeable friend who's seen real results — not a hype guy, not a corporate marketer. Conversational and confident. Professional but never stiff. No slang like "tradies". Say "service business owners" or just "business owners" or name the trade directly (plumber, detailer, etc). Never mention specific daily budgets like "$25/day" — talk about ad spend in general terms, or use results/percentages/ratios instead.
 
@@ -114,7 +114,7 @@ OVERLAY RULE: Only include an overlay object for Talking Head videos (line1 and 
 The script must have:
 - A strong hook (first 3-5 seconds — make them stop scrolling)
 - Clear value in the middle (teach something real and specific)
-- A closing line — but ONLY add a CTA ("DM me ADS" / "follow @marcomarkets") if this is one of the max-2 CTA videos for the week. Otherwise end with a punchy value statement, no pitch at all.
+- A closing line — but ONLY add a CTA ("DM me ADS" / "follow @marcochestaro") if this is one of the max-2 CTA videos for the week. Otherwise end with a punchy value statement, no pitch at all.
 
 CTA RULE — applies to BOTH the script lines and captions together:
 - Max 2 out of 7 videos per week should have any CTA anywhere (script or caption)
@@ -166,7 +166,7 @@ def fallback_script(topic, post_type, day_label):
         "film": "Direct to camera, confident delivery.",
         "captions": [
             {"label": "A", "text": "coming soon."},
-            {"label": "B", "text": "follow @marcomarkets for daily meta ads content for service businesses"},
+            {"label": "B", "text": "follow @marcochestaro for daily meta ads content for service businesses"},
             {"label": "C", "text": "more this week."}
         ],
         "lines": [

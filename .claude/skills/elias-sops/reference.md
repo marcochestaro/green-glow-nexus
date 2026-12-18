@@ -93,7 +93,7 @@ Source: 50-page PDF "Elias_boards_04" (Truss portal boards 04.1-04.11) plus Tele
 - Pre-call process: "duplicate all of it for the new industry".
 - "if the niche slows down let's focus on a different market for winter".
 
-## Gap check for @marcomarkets (as of the profile audit, 83/100; DM-ready is 85)
+## Gap check for @marcochestaro (as of the profile audit, 83/100; DM-ready is 85)
 - Profile photo small, not a close-up smile.
 - Proof shows only small ad spend; bigger owners say "$10k a month is below where I'm at". Keep the $10k bio (exclude out loud).
 - Looks young: needs more proof and authority before asking for trust.

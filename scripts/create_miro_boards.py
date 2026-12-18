@@ -589,7 +589,7 @@ def board_header(board_id, title, total_w):
     """Title + handle — no background shape, sits on Miro's default canvas."""
     add_text(board_id, title, x=total_w / 2, y=-100, w=min(total_w, 1200),
              font_size=30, color=DARK, bold=True)
-    add_text(board_id, '@marcomarkets', x=total_w / 2, y=-55, w=400,
+    add_text(board_id, '@marcochestaro', x=total_w / 2, y=-55, w=400,
              font_size=16, color=GRAY)
 
 
@@ -796,7 +796,7 @@ def get_team_id():
 
 
 def create_board(title):
-    payload = {'name': title, 'description': 'Weekly board — @marcomarkets'}
+    payload = {'name': title, 'description': 'Weekly board — @marcochestaro'}
     team_id = get_team_id()
     if team_id:
         payload['teamId'] = team_id

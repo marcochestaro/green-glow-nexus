@@ -15,7 +15,7 @@ def claude_ideas():
         print("No CLAUDE_API_KEY — skipping idea generation")
         return None
 
-    prompt = """You are generating video content ideas for @marcomarkets — Marco, who runs Meta ads for local service businesses (plumbers, window cleaners, landscapers, HVAC, car detailers, electricians, cleaners, painters, etc).
+    prompt = """You are generating video content ideas for @marcochestaro — Marco, who runs Meta ads for local service businesses (plumbers, window cleaners, landscapers, HVAC, car detailers, electricians, cleaners, painters, etc).
 
 His audience: service business owners who want more leads via Meta ads. They're practical people — they want tactics, proof, and real talk.
 
