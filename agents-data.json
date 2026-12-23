@@ -1,24 +1,25 @@
 {
-  "updated": "2026-12-22T19:45:22Z",
-  "updated_display": "Dec 22, 2026 at 19:45 UTC",
+  "updated": "2026-12-23T19:23:57Z",
+  "updated_display": "Dec 23, 2026 at 19:23 UTC",
   "agents": {
     "ads": {
-      "headline": "Service ads targeting homeowners by life events outperform broad demographic targeting",
+      "headline": "Lead generation interest surging; service businesses should pivot messaging now",
       "actions": [
-        "Create separate ad sets targeting 'moved in last 6 months' and 'recently purchased home' in Advantage+ shopping campaigns",
-        "Test life event audiences (new homeowners, home improvement interest) at $25/day split across 3 audiences instead of broad age/location targeting",
-        "Build custom audience from Google Maps reviews of competitor service businesses to retarget dissatisfied customers"
+        "Rewrite ad copy to emphasize 'free quote' and 'instant estimate' CTAs instead of service features",
+        "Split test lead magnet angles: emergency availability vs. quality guarantees for your $25/day budget",
+        "Add location-based lead form ads targeting high-intent searches in your service area this week"
       ],
-      "source": "r/FacebookAds weekly discussion on service business conversion patterns"
+      "source": "Google Trends lead generation spike (65 interest) + r/FacebookAds lead quality discussions"
     },
     "creative": {
-      "headline": "POV-style talking head hooks outperforming every other format this week",
+      "headline": "Unable to provide strategic recommendation without performance data",
+      "format": "Data Insufficient",
       "actions": [
-        "Open with: 'POV: you just spent $500 on ads and got zero leads \u2014 here's the exact reason why'",
-        "Film a 30s talking head: start mid-sentence like you're already explaining something urgent. No intro. No 'hey guys'. Straight into the pain point. End with DM me ADS.",
-        "Avoid posting carousels this week \u2014 algorithmic reach for static posts is down, Reels are getting 3-5x more distribution"
+        "ERROR: Google Trends showing all zeros \u2014 no search volume data available",
+        "ERROR: No top performing content discussions provided \u2014 no engagement metrics to analyze",
+        "ERROR: 'What's failing' section empty \u2014 cannot identify what's currently hurting reach"
       ],
-      "source": "r/socialmediamarketing + r/InstagramMarketing"
+      "source": "Data provided is incomplete. Need: (1) Actual Reel view counts from past 7 days, (2) Engagement rates by content type, (3) Specific posts that underperformed, (4) Audience feedback/complaints, (5) DM conversion metrics"
     },
     "critic": {
       "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
