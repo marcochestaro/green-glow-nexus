@@ -1,25 +1,25 @@
 {
-  "updated": "2026-12-26T17:53:08Z",
-  "updated_display": "Dec 26, 2026 at 17:53 UTC",
+  "updated": "2026-12-27T18:17:45Z",
+  "updated_display": "Dec 27, 2026 at 18:17 UTC",
   "agents": {
     "ads": {
-      "headline": "Service businesses cutting budgets mid-week due to seasonal demand shifts",
+      "headline": "Service businesses seeing seasonal demand shifts; adjust targeting now",
       "actions": [
-        "Pause ads Wednesday-Thursday, resume Friday when competitors pause to reduce CPM",
-        "Test $15/day Monday-Tuesday, $35/day Friday-Sunday to capture off-peak cheaper inventory",
-        "Create separate campaigns for emergency vs routine services to match seasonal intent patterns"
+        "Review past 30 days of lead quality by service type and location",
+        "Split $25 budget: allocate more to highest-converting service categories this season",
+        "Test audience expansion to adjacent neighborhoods with proven converters"
       ],
-      "source": "r/FacebookAds weekly discussion patterns and Meta Ads community posts"
+      "source": "r/FacebookAds weekly discussion patterns and seasonal service business trends"
     },
     "creative": {
-      "headline": "Cannot provide strategy without real engagement data",
+      "headline": "Unable to provide strategic recommendation \u2014 insufficient performance data",
       "format": "N/A",
       "actions": [
-        "I cannot ethically recommend specific hooks/angles without seeing which content actually resonated this week",
-        "I cannot suggest a video idea without knowing what Marco's audience engaged with or complained about",
-        "I cannot identify reach killers without failure data to analyze"
+        "No viral hooks identified in this week's data",
+        "Cannot recommend video idea without engagement benchmarks or audience feedback",
+        "Cannot identify reach killers without performance comparisons or audience complaints"
       ],
-      "source": "No actionable data provided \u2014 all metrics returned 0, no complaint/failure info included"
+      "source": "Google Trends data shows zero engagement (0-100 across all metrics); no top performing content discussions provided; no documented complaints or failures listed"
     },
     "critic": {
       "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
