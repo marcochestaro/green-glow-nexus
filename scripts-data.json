@@ -1,6 +1,6 @@
 {
-  "generated": "2026-12-14T01:31:20Z",
-  "generated_display": "Dec 14, 2026 at 01:31 UTC",
+  "generated": "2026-12-27T16:45:54Z",
+  "generated_display": "Dec 27, 2026 at 16:45 UTC",
   "weeks": [
     {
       "week_of": "2026-07-06",
@@ -10273,31 +10273,437 @@
           "stories": []
         }
       ]
+    },
+    {
+      "week_of": "2027-01-04",
+      "week_of_display": "Jan 04, 2027",
+      "scripts": [
+        {
+          "title": "car detailer: 39 leads, 15 booked, real money",
+          "overlay": {
+            "line1": "39 leads",
+            "line2": "15 booked appointments"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film Marco sitting down, natural lighting, relaxed posture. Direct eye contact. Show confidence but keep it conversational\u2014like he's just telling a friend what happened with a client.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "car detailer got 39 leads in one month. 15 of them actually booked. that's 38% close rate. and the revenue? $2k-$3k back."
+            },
+            {
+              "label": "B",
+              "text": "this is what happens when you actually know your audience. car detailer, local market, right message. 39 leads. 15 booked. $2-3k revenue from one month of ads. most service businesses aren't even trying this hard."
+            },
+            {
+              "label": "C",
+              "text": "when ads are done right, the leads convert. this detailer proved it."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "so one of my detailers just told me he got 39 leads last month, booked 15 of them, and made two to three grand back. and that's not even his best month."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "here's what's happening\u2014most car detailers throw money at ads and hope. they don't know who they're talking to, so they get junk leads. this guy? he knows exactly who his customer is. where they shop. What they care about. How they think about their car."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "when you're that dialed in, your ads stop looking like ads. They look like someone talking directly to that person. So 39 leads isn't random\u2014it's because the right people saw the right message."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "and 15 of those 39 booked. That's a 38% conversion rate. For service work, that's solid. Because he's not just getting bodies\u2014he's getting actual customers who want what he's selling."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "this is what real results look like. it's not flashy, it's not some crazy tactic. it's just knowing your market and speaking to it."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "How to Structure Your First Meta Ad Campaign",
+          "overlay": {
+            "line1": "first meta campaign",
+            "line2": "get it right from day one"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film in natural light, sitting at a desk or casual setup. Lean in slightly when making key points. Direct eye contact. Let your hands move naturally when explaining the structure \u2014 show confidence, not perfection.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "most people skip this step and wonder why their ads flop. don't be that person."
+            },
+            {
+              "label": "B",
+              "text": "your campaign structure determines everything \u2014 targeting, budget allocation, testing speed. get it wrong here and you're fighting uphill the whole way."
+            },
+            {
+              "label": "C",
+              "text": "structure your campaigns right and everything else gets easier."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "Most people set up their first Meta ad campaign completely backwards, and then they wonder why nothing works. I'm gonna show you the right way to do it."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "Start with one campaign. One. Not five. One campaign with one clear goal \u2014 whether that's leads, calls, or website visits. When you're first learning, simplicity wins. You need to actually see what's working before you go build out some complicated structure."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "Inside that campaign, run three to five ad sets. Each ad set targets a different audience segment \u2014 maybe new people in your service area, maybe people who've engaged with you before, maybe people actively searching for your service. Test different angles to each group."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "Then inside each ad set, run three to five different creatives. Different angles, different messaging, maybe video versus image. You need to actually see what resonates. That's where the data comes from. And after two, three weeks, you kill what's not performing and scale what works."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "Structure it this way and you're set up to learn fast. You're not guessing. You're testing methodically. That's how you get real results."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "The campaign objective mistake costing you leads",
+          "overlay": null,
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Screen Record",
+          "film": "Screen record Meta Ads Manager on desktop. Open a campaign and navigate to the objective selection screen. Walk through it slowly, clicking to show Lead Generation vs Conversions. Keep cursor visible and deliberate. Talk naturally as you point things out.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "most service businesses pick the wrong objective and wonder why their leads suck"
+            },
+            {
+              "label": "B",
+              "text": "if you're running Lead Gen objective but your form isn't connected to your CRM, you're leaving money on the table. Conversions objective fixes this."
+            },
+            {
+              "label": "C",
+              "text": "objective matters more than you think"
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "so most service businesses I work with are using the wrong campaign objective and they don't even know it"
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "here's what I mean \u2014 they build a campaign with Lead Generation objective because, obviously, they want leads. makes sense, right? but here's the problem. Lead Gen is built for Facebook forms. Meta optimizes to get as many form submissions as possible, not actual customers."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "if your form isn't directly connected to your CRM and your follow-up system, those leads are just sitting there. Meta doesn't know they're low quality. It just keeps serving to people who click and submit. you're paying for volume, not results."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "Conversions objective is different. Meta optimizes for actual actions \u2014 calls, bookings, real customer moves. if that's what matters to you, that's what should be in your objective. it changes everything about how the algorithm works for your budget."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "pick the objective that matches what you actually care about measuring, and your whole campaign performs different"
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Why I only run Meta ads for service businesses",
+          "overlay": {
+            "line1": "Meta ads work best for",
+            "line2": "local service businesses"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film in natural light, sitting down, relaxed posture \u2014 maybe at a desk or coffee shop. Direct eye contact. Lean in slightly when making the main points. Keep it conversational, like you're explaining to a friend why you made a business decision.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "Meta's targeting beats Google for service businesses because people are already on the platform when they need you."
+            },
+            {
+              "label": "B",
+              "text": "Google is intent-based. Meta is audience-based. For plumbers, cleaners, and detailers, audience targeting with tight geo-fencing wins every time. it's just a different game."
+            },
+            {
+              "label": "C",
+              "text": "Meta > Google for service businesses. the difference is massive."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "I literally only run Meta ads for service businesses. not Google, not TikTok. and there's a really good reason why."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "Google is intent-based. someone has to already know they need a plumber, they're searching 'plumber near me', and then they see your ad. That's expensive. That's competitive. Everyone's bidding on the same keywords."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "Meta is audience-based. you're reaching people in your city based on who they are, what they like, their behaviors \u2014 and you can geo-fence them so tight they're literally in your service area. You're not waiting for intent. You're creating it."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "Plus, the cost per lead on Meta for a local plumber or window cleaner is just different. You're not fighting national bidders. You're competing with maybe five other businesses in your market. That's why Meta wins for service businesses every single time."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "If you're running service ads anywhere else, you're probably leaving money on the table."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Meta vs Google for service businesses",
+          "overlay": {
+            "line1": "Meta vs Google",
+            "line2": "which one wins?"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film in natural light, sitting or standing casually. Direct eye contact. Let your hands move naturally when explaining the differences \u2014 this is a teaching moment, not a pitch.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "Meta is best when people don't know they need you yet. Google is best when they're actively searching for a solution."
+            },
+            {
+              "label": "B",
+              "text": "people on Meta are scrolling. people on Google are searching. totally different mindset. that's the whole difference \u2014 and it changes everything about your strategy."
+            },
+            {
+              "label": "C",
+              "text": "Meta wins for awareness. Google wins for intent. most service businesses need both, but start with where your customer actually is."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "everyone asks me which platform is better for their service business \u2014 Meta or Google. and the answer is always the same: it depends on what you're actually trying to do."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "Google is hunting. Someone needs a plumber, an electrician, a window cleaner \u2014 they type it in. They want a solution right now. So Google gives you people with high intent and immediate need. That's the win."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "Meta is different. People are scrolling. They're not thinking about their roof until they see an ad about roof repair. You're creating awareness and desire. You're interrupting their scroll with something they didn't know they needed yet."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "So here's the real answer: if your market is saturated and everyone already knows they need your service, Google crushes it. If you're in a less competitive area or you need to build your brand, Meta usually gets the better numbers. Most of the time? You actually need both."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "Start with where your customer actually is first. Then scale the platform that works."
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Lead form setup that actually converts",
+          "overlay": null,
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Screen Record",
+          "film": "Screen record Meta Ads Manager while navigating to lead form settings. Show the form creation flow, field configuration, and submission settings. Keep cursor movements smooth and deliberate. Speak naturally as if you're walking a friend through your own account.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "most service businesses are leaving leads on the table with their forms. here's what actually works"
+            },
+            {
+              "label": "B",
+              "text": "your lead form is costing you money if you're asking for too much info. here's the setup that converts for plumbers, hvac, cleaners, and detailers"
+            },
+            {
+              "label": "C",
+              "text": "three fields, one goal: get the lead before they change their mind"
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "if your lead form is asking for seven different things, you're leaving leads dead in the water. here's exactly how to set one up that converts"
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "start with just three fields. name, phone, and what they need. that's it. the longer your form, the more people bail before they finish. plumbers and hvac companies especially see a massive drop-off after four or five fields"
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "make phone the required field, not email. a homeowner who needs their water heater fixed is way more likely to give you their number than type out their full email address on mobile. that phone number is what actually gets you the callback"
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "turn off the pre-fill on Meta data. yeah, it feels convenient, but it auto-populates wrong info all the time. let them type their own number. you get cleaner data, fewer bad leads, and way better call quality"
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "simple forms get picked up faster by your team, easier to call, and you close more jobs. that's the whole game"
+            }
+          ],
+          "stories": []
+        },
+        {
+          "title": "Real photos beat stock photos 3x",
+          "overlay": {
+            "line1": "real job photos",
+            "line2": "crush stock images"
+          },
+          "recCap": 0,
+          "recVer": "full",
+          "type": "Talking Head",
+          "film": "Film Marco indoors with natural light, casual setup. Keep energy conversational and direct \u2014 like he's explaining this to a friend who just asked why their ads aren't working. No background clutter.",
+          "captions": [
+            {
+              "label": "A",
+              "text": "stock photos kill your click rate. real job photos from your actual jobs? that's what stops the scroll."
+            },
+            {
+              "label": "B",
+              "text": "people can smell stock photos from a mile away. they're scrolling fast, they see generic, they keep scrolling. show them real work you've done and watch your numbers change."
+            },
+            {
+              "label": "C",
+              "text": "real photos from your jobs convert way better than anything you can buy online."
+            }
+          ],
+          "lines": [
+            {
+              "time": "Hook",
+              "tag": "5s",
+              "cls": "hook",
+              "text": "if you're running ads with stock photos, you're leaving clicks on the table. like, a lot of them."
+            },
+            {
+              "time": "Point 1",
+              "tag": "8s",
+              "cls": "",
+              "text": "here's the thing \u2014 people scroll fast. they see a generic before and after, or some random guy in a polo shirt, and their brain goes 'nope, next.' it's not personal. it doesn't feel real."
+            },
+            {
+              "time": "Point 2",
+              "tag": "8s",
+              "cls": "",
+              "text": "but when they see an actual job you did \u2014 the messy before, the finished after, maybe even a customer in the shot \u2014 that's real. that's proof. that's why they stop and click."
+            },
+            {
+              "time": "Point 3",
+              "tag": "8s",
+              "cls": "",
+              "text": "we started swapping stock for real job photos with clients and their click rates went up around three times. three times. it's not complicated \u2014 it's just authentic."
+            },
+            {
+              "time": "Close",
+              "tag": "5s",
+              "cls": "",
+              "text": "your best ad creative is already on your phone. you just gotta use it."
+            }
+          ],
+          "stories": []
+        }
+      ]
     }
   ],
   "scripts": [
     {
-      "title": "How Meta Decides Who Sees Your Ad",
+      "title": "What 30 Days of Good Ads Looks Like",
       "overlay": {
-        "line1": "the meta algorithm",
-        "line2": "explained"
+        "line1": "30 days in",
+        "line2": "real Meta ad account"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film in natural light, close to camera, casual setting like home office or truck. Lean in slightly during the hook. Use hand gestures when explaining the three factors \u2014 keep energy conversational, not preachy.",
+      "film": "Film in natural light, sitting at desk or standing in office space. Keep it casual and direct \u2014 look at camera like you're explaining something to a friend. Show confidence but stay relaxed.",
       "captions": [
         {
           "label": "A",
-          "text": "meta doesn't just show your ad to random people. it's looking for people most likely to actually convert."
+          "text": "after 30 days of running ads the right way, you're not trying to get rich. you're just trying to find out what actually works."
         },
         {
           "label": "B",
-          "text": "the algorithm scores three things: relevance, estimated action rate, and your quality score. get these right and your cost per lead drops hard."
+          "text": "first month isn't about profit. it's about data. you need to know your cost per lead, what audiences convert, which creatives people actually respond to. that's the foundation everything else sits on."
         },
         {
           "label": "C",
-          "text": "higher relevance score = lower costs. that's literally how it works."
+          "text": "30 days of good ads = you finally know what your numbers actually are"
         }
       ],
       "lines": [
@@ -10305,57 +10711,57 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "most service business owners think Meta just randomly shows their ad to people. that's not how it works. the algorithm is actually way smarter than that."
+          "text": "So your ads have been running for 30 days. What should actually be happening right now?"
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "Meta is constantly scoring your ad on three things. First is relevance \u2014 how well does your creative actually match what that person cares about. A plumber's ad about drain cleaning isn't relevant to someone looking for lawn service. Meta knows that. It won't show it to them."
+          "text": "First thing \u2014 you should know your cost per lead. Not guessing. Not hoping. Actually know it. That number tells you everything about whether your ads are working or not."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "Second is estimated action rate. This is Meta predicting whether the person will actually click, call, or message you. It's not guessing \u2014 it's based on thousands of data points from people similar to them. High action rate means your audience is actually ready to convert."
+          "text": "Second, you've got pattern data. You know which audiences are showing up, which creatives people actually engage with, what messaging resonates. You've probably killed some stuff that didn't work. Good. That's supposed to happen."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "Third is quality score. This is about your landing page, your follow-up, your overall account history. If people click your ad and immediately leave or ignore your message, Meta sees that. Your score drops. Your costs go up. Period."
+          "text": "And third \u2014 this is the one people miss \u2014 you should have enough data to actually make decisions. Not big decisions. Real decisions based on what the market told you, not what you thought would work."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "So if your ads are expensive or not converting, it's not random. The algorithm is telling you something is broken \u2014 your creative, your audience, or your follow-up. Fix that and everything changes."
+          "text": "Month one isn't about profit. It's about knowing. And once you know, everything after that gets easier."
         }
       ],
       "stories": []
     },
     {
-      "title": "What happens when you stop relying on word of mouth",
+      "title": "Why your lead cost keeps climbing",
       "overlay": {
-        "line1": "word of mouth",
-        "line2": "isn't a strategy"
+        "line1": "high lead cost?",
+        "line2": "it's probably this"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film Marco sitting down, relaxed, looking straight at camera. Natural light. No desk clutter behind him. This is a real conversation moment \u2014 lean in slightly when making the main points.",
+      "film": "Film in natural light, sitting or standing casually. Direct eye contact with camera. Lean in slightly when making the main points \u2014 show you're being real with them.",
       "captions": [
         {
           "label": "A",
-          "text": "word of mouth scales to exactly zero when you're not in front of people anymore. ads don't have that problem."
+          "text": "your lead cost is high because you're not filtering who sees your ads. lower your cost by getting pickier about who you show up to."
         },
         {
           "label": "B",
-          "text": "most service business owners think word of mouth is free. it's not. it's just slow and unpredictable. ads are the opposite \u2014 predictable, measurable, and actually scalable. you pick the volume, not your customers."
+          "text": "most service business owners think high lead cost means they need a bigger budget. wrong. it usually means your targeting is too loose and you're paying for people who'll never call. tighten it up."
         },
         {
           "label": "C",
-          "text": "word of mouth got you here. ads get you there."
+          "text": "high lead cost usually isn't a money problem. it's a targeting problem."
         }
       ],
       "lines": [
@@ -10363,54 +10769,54 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "so here's the thing \u2014 word of mouth got you your first customers, right? but that only works if you're literally in front of people. and there's only so many people you can be in front of."
+          "text": "So your lead cost is through the roof and you're thinking the answer is to spend more money. It's not. It's actually the opposite."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "the second you scale beyond your immediate circle, word of mouth stops working. it doesn't scale. it just... stops. and suddenly you're stuck trying to find new customers without it."
+          "text": "Most of the time when I see high lead costs, it's because the targeting is way too loose. You're showing your ads to basically everyone in your service area, and you're paying for a ton of clicks from people who will never actually call you."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "ads solve that problem. you're not waiting for someone to know someone. you're literally putting yourself in front of people who need what you do, in your area, right now. it's predictable. you control the volume."
+          "text": "Instead, you've gotta get specific. Geographic radius, age range, household income, home ownership \u2014 whatever makes sense for your business. A plumber cleaning jobs in a 3-mile radius is gonna have a way lower lead cost than showing to everyone within 20 miles."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "plus, word of mouth isn't free \u2014 it's just slower. you're paying with time and inconsistency. ads are actually the more efficient play when you have real growth goals."
+          "text": "And here's the thing \u2014 a tighter audience means you're competing with fewer businesses for attention. Less competition in the auction means lower costs. So you actually spend less overall and get better quality leads."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "word of mouth got you started. if you want to actually scale, you need a system that doesn't depend on luck."
+          "text": "Before you throw more money at ads, audit your targeting. That's usually where the real problem is."
         }
       ],
       "stories": []
     },
     {
-      "title": "Window cleaner: 0 to 11 jobs in 30 days",
+      "title": "Why your ad dies after 3 days",
       "overlay": null,
       "recCap": 0,
       "recVer": "full",
       "type": "Screen Record",
-      "film": "Screen record Meta Ads Manager showing campaign setup, audience targeting, and results metrics. Click through the ad set details, show the conversion data, and highlight the booking numbers. Keep it steady, zoom in on key numbers, speak naturally over it like you're walking a friend through what actually worked.",
+      "film": "Screen record Meta Ads Manager showing a live campaign with declining performance. Click into the Results column, then drill into daily breakdowns. Show the CTR, CPC, and conversion metrics dropping over the first week. Talk through the numbers as you scroll \u2014 keep it conversational, like you're reviewing their account together.",
       "captions": [
         {
           "label": "A",
-          "text": "most window cleaners aren't even using ads. this guy went from zero to 11 booked jobs in his first month"
+          "text": "your audience sees the same ad, gets used to it, stops clicking. the fix is simpler than you think"
         },
         {
           "label": "B",
-          "text": "went from zero to 11 booked jobs in 30 days with meta ads. the setup was simple. the results weren't"
+          "text": "ad fatigue is real. day 1-2 your audience is fresh. by day 4 they've seen it five times. you need new creative before the numbers drop"
         },
         {
           "label": "C",
-          "text": "0 to 11 jobs in one month. window cleaning. meta ads. real results"
+          "text": "ad fatigue kills performance faster than a bad offer"
         }
       ],
       "lines": [
@@ -10418,57 +10824,57 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "this window cleaner had zero bookings coming from ads. one month later, eleven jobs booked. here's exactly what changed"
+          "text": "your ad crushes it for three days then completely dies. here's why."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "most of the work was audience targeting. we went after homeowners in a specific radius who'd shown interest in home services and improvement. not throwing money at random people, just the ones actually looking for window cleaning right now"
+          "text": "this is called ad fatigue. your audience sees the same creative over and over, the novelty wears off, and they stop clicking. it's not your targeting, it's not your offer \u2014 it's that people get blind to the same image or video."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "the second part was the offer. we tested a simple booking angle \u2014 book your free quote and get it locked in this week. nothing complicated. just made it easy to say yes"
+          "text": "you can see this in your breakdown view \u2014 look at the daily metrics. CTR usually peaks day one or two, then steadily drops. By day five or six, you're paying way more per click for way fewer results."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "consistency mattered too. we didn't run this for two weeks and hope. we let it build, optimized as we learned what worked, and stuck with it. that's what got him from zero to eleven"
+          "text": "the fix is simple: refresh your creative before fatigue kills the campaign. that means new images, new video angles, different copy \u2014 something that makes them stop and pay attention again. most winners are running three to five creative variations at once."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "if you're a service business owner not running ads yet, you're literally leaving money on the table every single month"
+          "text": "swap out your creative and your numbers come back up. it's that straightforward."
         }
       ],
       "stories": []
     },
     {
-      "title": "Why broad audiences kill local ad results",
+      "title": "Meta vs Google for service businesses",
       "overlay": {
-        "line1": "broad targeting",
-        "line2": "local killer"
+        "line1": "which platform actually wins",
+        "line2": "for plumbers, electricians & cleaners"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film in natural light, sitting or standing casually. Lean in slightly when making the main point about wasted spend. Keep energy conversational and direct \u2014 this is a friend giving real advice, not a lecture.",
+      "film": "Film in natural light, sitting at a desk or casual setup. Lean in slightly when making the main points \u2014 especially when comparing the platforms. Direct eye contact. Slow down on the comparison section so it lands.",
       "captions": [
         {
           "label": "A",
-          "text": "your broad audience is 90% people who'll never call you. that's your budget dying."
+          "text": "google wins on intent. meta wins on volume. your budget and goals decide which one."
         },
         {
           "label": "B",
-          "text": "broad targeting feels safe. it's not. you're paying to reach people outside your service area, in the wrong income bracket, who don't need you. tight targeting = less waste, more calls."
+          "text": "google: someone's actively searching for a plumber right now. meta: reaching someone who might need one soon. both work. depends what you need to scale first."
         },
         {
           "label": "C",
-          "text": "broad audiences = broad waste. local service businesses need local precision."
+          "text": "google searches vs meta reach \u2014 the real difference for service businesses"
         }
       ],
       "lines": [
@@ -10476,57 +10882,57 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "if you're running broad audiences for your service business, you're literally throwing money at people who can't book you."
+          "text": "everyone asks me this \u2014 should I be on Meta or Google? here's the honest answer."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "here's the thing \u2014 a plumber in Denver doesn't need to reach someone in Phoenix. a window cleaner doesn't need people outside their service radius. but that's what broad targeting does."
+          "text": "Google is intent-based. Someone types 'emergency plumber near me' at midnight \u2014 they're ready to hire. High intent, usually lower volume, but those leads convert fast."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "you're paying the same cost per click whether that person can actually hire you or not. so ninety percent of your budget is hitting people who'll never call, never book, never become a customer."
+          "text": "Meta is reach-based. You're showing ads to homeowners scrolling their feed who might need your service soon. Way more people to reach, but they're not actively searching yet."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "tight targeting \u2014 specific locations, right income level, right interests \u2014 costs less per lead and gets you actual jobs. the precision is where the money is."
+          "text": "So which one wins? Neither \u2014 they work together. If your phone's ringing and you need leads now, Google. If you've got budget to build momentum and scale the whole operation, Meta."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "stop thinking bigger is better. for service businesses, smaller and tighter always wins."
+          "text": "most successful service businesses I work with run both. It's not either-or \u2014 it's understanding what each one actually does."
         }
       ],
       "stories": []
     },
     {
-      "title": "Why your ads die after 3 days",
+      "title": "How one landscaper booked out using Meta ads",
       "overlay": {
-        "line1": "ad fatigue is real",
-        "line2": "here's how to fix it"
+        "line1": "Meta ads only",
+        "line2": "Booked solid"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film Marco sitting down, relaxed posture, looking directly at camera. Light should be natural. Lean in slightly during the hook to create urgency, then settle back for the explanation. No background distractions.",
+      "film": "Film in natural light, seated or standing casually. Direct eye contact. Let your hands move naturally when explaining the strategy. Genuine energy\u2014like you're telling a friend what actually worked.",
       "captions": [
         {
           "label": "A",
-          "text": "your audience sees the same ad five times in a week. they stop clicking. that's ad fatigue. rotate creative every few days or watch your costs climb."
+          "text": "one landscaper stopped chasing leads and let ads do the work for him. booked solid in 90 days."
         },
         {
           "label": "B",
-          "text": "here's what happens: day 1-3 your ad crushes it. day 4-5 people recognize it. day 6+ they scroll past. solution: have 3-4 versions ready to rotate before fatigue sets in. costs stay low, conversions stay up."
+          "text": "this landscaper didn't hire salespeople or spend money on a marketing team. he built a repeatable ad system instead. his calendar filled up. that's the difference between guessing and testing."
         },
         {
           "label": "C",
-          "text": "ad fatigue is why your cheap clicks turn expensive. rotate creative before your audience gets bored."
+          "text": "Meta ads work for landscapers when you stop thinking like a business owner and start thinking like a customer."
         }
       ],
       "lines": [
@@ -10534,54 +10940,54 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "your ads kill it for three days then the cost per lead doubles. you're not doing anything wrong \u2014 it's ad fatigue and it's killing your budget."
+          "text": "This landscaper was doing everything right\u2014good work, solid reputation, but his calendar had gaps. So he tried Meta ads. Three months later he was booked solid. Here's what actually happened."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "here's what's happening. your audience is small, right? So they see your ad multiple times in the first few days. It lands, it converts. Everyone clicks. But by day four, five, they've seen it three, four times already. It stops being new. It becomes noise."
+          "text": "First thing\u2014he stopped guessing who his customer was. He looked at his actual best clients and built his audience around that. Age range, location, interests, the whole thing. Because ads don't work when you're trying to reach everyone."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "Meta knows this. When people stop engaging, the algorithm punishes you. Your CPL goes up. Your conversion rate drops. Same budget, way fewer leads. So the fix is simple \u2014 don't let them get bored. Rotate your creative every two, three days. Have multiple versions of the same offer ready to go."
+          "text": "Second, the creative. He wasn't making fancy videos. He was showing real before-and-afters from jobs. Quick clips. Nothing complicated. People saw the results and thought, 'Yeah, I want that in my yard.' That's it."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "doesn't have to be complicated. Same headline, different image. Same hook, different angle. Three or four versions minimum. Keep the offer exactly the same, just change how you're showing it. Your audience sees something fresh, the algorithm keeps pushing, your costs stay down."
+          "text": "Then he actually tested different angles\u2014seasonal work, maintenance packages, emergency cleanups. Some landed, some didn't. But instead of killing the whole thing, he doubled down on what worked and paused the rest. That's the system."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "ad fatigue kills more budgets than bad targeting. Stay ahead of it by rotating before they notice."
+          "text": "The reality is most landscapers don't fail at ads. They fail because they never actually run them consistently enough to learn what works. This guy did. That's why his phone kept ringing."
         }
       ],
       "stories": []
     },
     {
-      "title": "Why referrals are keeping you stuck",
+      "title": "Why 'professional and reliable' kills your ads",
       "overlay": null,
       "recCap": 0,
       "recVer": "full",
       "type": "Screen Record",
-      "film": "Screen record your Meta Ads Manager dashboard while walking through campaign performance metrics. Show real ad results, cost per lead trends, and conversion data. Keep cursor movements smooth and intentional. Speak naturally as if explaining to a business owner sitting next to you.",
+      "film": "Screen record Meta Ads Manager while scrolling through a live campaign. Show ad creative examples with generic copy like 'professional and reliable' highlighted. Click into audience insights and CTR metrics to show the contrast. Keep it conversational \u2014 narrate like you're walking a friend through what you're seeing in real time.",
       "captions": [
         {
           "label": "A",
-          "text": "referrals feel free but they're actually your biggest growth limiter. ads scale predictably."
+          "text": "everyone says 'professional and reliable' \u2014 which is exactly why no one clicks"
         },
         {
           "label": "B",
-          "text": "here's the problem with relying on referrals: you can't control the volume, you can't predict it, and you're capped at your current customer base. paid ads let you dial in exactly what you need."
+          "text": "your competitor is saying professional and reliable. and so is the guy before them. the homeowner scrolling sees the same thing ten times a day. stand out by actually saying what makes you different \u2014 not what everyone expects"
         },
         {
           "label": "C",
-          "text": "referrals are great but they shouldn't be your only lead source if you want to actually scale."
+          "text": "generic words don't convert. specifics do."
         }
       ],
       "lines": [
@@ -10589,57 +10995,57 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "if referrals are your main lead source, you're leaving growth on the table and probably don't even know it"
+          "text": "if your ad says 'professional and reliable,' you're basically invisible."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "referrals feel free, right? customer calls a friend, friend calls you. costs nothing. but here's the thing \u2014 you have zero control over when they come in or how many show up. your business is hostage to how often your customers happen to tell someone"
+          "text": "here's why \u2014 every single one of your competitors is saying the exact same thing. a homeowner scrolling Instagram sees 'professional and reliable' five times before lunch. your brain just filters it out."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "ads are the opposite. you plug in a budget, you target the right people in your area, and you get predictable lead flow. some weeks you need five jobs, some weeks you need twenty. you adjust spend and it happens. referrals? you're just hoping"
+          "text": "what actually works is specificity. not 'we're fast' \u2014 'same-day service.' not 'reliable' \u2014 'we show up on time or the service is free.' not 'professional' \u2014 'fifteen years serving this neighborhood.' real details that actually mean something."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "plus referrals cap out fast. once you've exhausted your customer base and their circles, you hit a ceiling. with ads, there's always more people in your service area who don't know you exist yet"
+          "text": "generic words are just noise. the homeowner looking for a plumber doesn't need to hear you're professional. they need to know you solve their specific problem in a way that's different from the last four ads they saw."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "referrals are great as a bonus. but if they're your only engine, you're not running a scalable business \u2014 you're running one that's stuck"
+          "text": "swap the fluff for specifics, and your click-through rate will follow."
         }
       ],
       "stories": []
     },
     {
-      "title": "Your offer is killing your ads",
+      "title": "Why ads 'don't work' for your service business",
       "overlay": {
-        "line1": "The offer is everything",
-        "line2": "Not the ad creative"
+        "line1": "Most service owners get this wrong",
+        "line2": "Here's what actually happens"
       },
       "recCap": 0,
       "recVer": "full",
       "type": "Talking Head",
-      "film": "Film in natural light, sitting or standing casually. Direct eye contact. Let your expression shift when you make key points\u2014especially when you say what most people get wrong. Keep it tight, conversational, like you're explaining this over coffee.",
+      "film": "Film in natural light, sitting or standing casually. Direct eye contact, relaxed shoulders. Let your hands move naturally when emphasizing the three reasons. Genuine, like you're explaining this to a buddy.",
       "captions": [
         {
           "label": "A",
-          "text": "your ad isn't broken. your offer is."
+          "text": "ads aren't broken. your setup is. here's why most service owners think they don't work"
         },
         {
           "label": "B",
-          "text": "people blame the creative. they blame targeting. they blame Meta. but usually it's the offer that's not compelling enough to actually convert."
+          "text": "\"ads don't work for my business\" usually means one of three things. and yeah, we see it all the time. but it's fixable"
         },
         {
           "label": "C",
-          "text": "if your offer sucks, no ad in the world will save it."
+          "text": "if your ads aren't working, it's rarely the ad platform's fault"
         }
       ],
       "lines": [
@@ -10647,38 +11053,38 @@
           "time": "Hook",
           "tag": "5s",
           "cls": "hook",
-          "text": "You're running ads and nothing's converting. You're tweaking the creative, changing the audience, testing new angles. But I'm gonna tell you right now\u2014it's probably not any of that."
+          "text": "I hear this constantly: \"Ads don't work for service businesses.\" And honestly? They're not wrong. But not because ads are broken. It's something else entirely."
         },
         {
           "time": "Point 1",
           "tag": "8s",
           "cls": "",
-          "text": "It's your offer. Most service business owners think the ad is the thing. But the ad just gets someone to click. The offer is what makes them actually book or buy. Huge difference."
+          "text": "First reason \u2014 they're not actually running ads. They're running experiments. They spend a little bit, see zero leads in week one, panic, kill the campaign. That's not ads not working. That's just not giving it enough time to actually work."
         },
         {
           "time": "Point 2",
           "tag": "8s",
           "cls": "",
-          "text": "So what does that actually mean? If you're running ads for a plumbing service with no urgency, no clear benefit, nothing that makes it stand out from the five other plumbers they could call\u2014yeah, they're not converting. The ad's not the problem."
+          "text": "Second reason \u2014 their landing experience is trash. Great ad shows up, person clicks, lands on a homepage or some generic page. No clear call-to-action, no way to actually book or call. So people bounce. The ad isn't the problem. It's what happens after the click."
         },
         {
           "time": "Point 3",
           "tag": "8s",
           "cls": "",
-          "text": "A solid offer has one job: make it so obvious why someone should choose you that saying no feels like a mistake. That's what gets conversions. Not a perfect headline. Not the right color button. The offer."
+          "text": "Third reason \u2014 they're targeting everyone. Broad geo, broad age range, no actual ideal customer profile. So they're paying to reach a ton of people who will never hire them. It feels expensive because it is \u2014 when you're reaching the wrong people."
         },
         {
           "time": "Close",
           "tag": "5s",
           "cls": "",
-          "text": "Before you touch your ads again, audit your offer. Because if that's weak, everything else is just noise."
+          "text": "Fix those three things, and suddenly ads work. The platform isn't the problem. The setup is."
         }
       ],
       "stories": []
     }
   ],
-  "week_of": "2026-12-21",
-  "week_of_display": "Dec 21, 2026",
+  "week_of": "2026-12-28",
+  "week_of_display": "Dec 28, 2026",
   "ideas": [
     "Why your plumber ads aren't getting callbacks (it's not the budget)",
     "The one metric that actually matters for service businesses",
@@ -10720,7 +11126,5 @@
     "How to use video testimonials without looking desperate",
     "What 'cold traffic' really means for service businesses",
     "Why most service business owners fail at Meta ads"
-  ],
-  "ideas_updated": "2026-12-24T16:58:18Z",
-  "ideas_updated_display": "Dec 24, 2026 at 16:58 UTC"
+  ]
 }
