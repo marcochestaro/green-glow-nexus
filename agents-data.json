@@ -1,15 +1,15 @@
 {
-  "updated": "2026-12-28T23:06:17Z",
-  "updated_display": "Dec 28, 2026 at 23:06 UTC",
+  "updated": "2026-12-29T20:33:03Z",
+  "updated_display": "Dec 29, 2026 at 20:33 UTC",
   "agents": {
     "ads": {
-      "headline": "Meta Ads interest at 97/100 - competition surge incoming for service businesses",
+      "headline": "Lead gen quality crashing as competition floods $25 daily budgets",
       "actions": [
-        "Audit your $25/day budget allocation across campaigns today before CPCs rise",
-        "Test audience exclusions to reduce overlap with competitors entering the platform",
-        "Document your current CTR and conversion rates as baseline before competition peaks"
+        "Audit your lead quality score in Ads Manager; remove bottom 30% by cost-per-lead",
+        "Test location-based exclusions to reduce service area overlap with competitors",
+        "Switch 40% of budget to video lead ads with pre-qualified questions about budget/timeline"
       ],
-      "source": "Google Trends peak interest (97/100) + r/FacebookAds weekly discussion patterns"
+      "source": "r/FacebookAds weekly discussion threads - recurring complaints about $25-50 daily budgets yielding poor quality leads"
     },
     "creative": {
       "headline": "POV-style talking head hooks outperforming every other format this week",
