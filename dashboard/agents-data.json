@@ -1,43 +1,44 @@
 {
-  "updated": "2026-12-31T20:18:52Z",
-  "updated_display": "Dec 31, 2026 at 20:18 UTC",
+  "updated": "2027-01-01T20:37:15Z",
+  "updated_display": "Jan 01, 2027 at 20:37 UTC",
   "agents": {
     "ads": {
-      "headline": "Meta Ads interest surging - competitive pressure rising for service businesses",
+      "headline": "Lead generation interest dropping; service businesses losing search visibility now",
       "actions": [
-        "Audit your ad account for cost creep; compare CPL week-over-week to establish baseline",
-        "Test audience exclusions (competitors' website visitors) to reduce wasted $25/day spend",
-        "Shift budget toward geo-targeted afternoon slots (2-5pm) when local service calls peak"
+        "Audit your ad landing pages for clear phone/booking CTAs before competitors capture intent",
+        "Test running ads during peak service request hours (7-9am, 4-6pm) to catch high-intent users",
+        "Create time-sensitive offers ('Book this week, save $X') to convert the shrinking lead pool faster"
       ],
-      "source": "Google Trends meta ads spike (58 interest) + r/FacebookAds weekly discussion patterns"
+      "source": "Google Trends week-over-week decline in lead generation searches + r/FacebookAds seasonal patterns"
     },
     "creative": {
-      "headline": "Unable to generate strategy \u2014 no performance data available",
+      "headline": "Unable to provide real-time strategy \u2014 data shows zero trending signals",
       "format": "N/A",
       "actions": [
-        "No engagement metrics, comment themes, or trending topics detected in provided data",
-        "Google Trends returned all zeros; no top performing content discussions listed; no failure patterns identified",
-        "Cannot recommend without: (1) actual Reel view counts, (2) DM/comment volume by content type, (3) audience feedback, (4) video completion rates"
+        "No actionable hook data available from provided sources",
+        "No video idea can be responsibly recommended without actual performance metrics",
+        "Cannot identify reach-killers without engagement/complaint data"
       ],
-      "source": "Data insufficient \u2014 need Marco's Instagram Insights (last 7 days): views by format, saves, shares, DM inquiries, audience comments, and traffic source breakdown"
+      "source": "Google Trends returned all zeros; no performance discussion data or complaints provided"
     },
     "critic": {
-      "headline": "Broad targeting wasting budget on wrong audience completely",
+      "headline": "Most failing ads this week have no clear offer \u2014 just a service name",
       "actions": [
-        "Review all active campaigns and check if targeting is set to 'Broad' or 'Advantage+' without custom audiences",
-        "In Ads Manager, go to each campaign's Audience section and verify you have specific location, age, and interest targeting applied for local service businesses",
-        "Compare your Cost Per Lead (CPL) week-over-week; if it jumped 30%+ without quality improvement, broad targeting is hemorrhaging your budget on irrelevant clicks"
+        "Open your current ad \u2014 does it have a specific outcome and deadline, or just your service name?",
+        "If your CTA is 'Learn More' or 'Contact Us' \u2014 change it to 'Get a Free Quote' or similar action",
+        "Check your click-to-lead rate: if under 15%, your offer is the problem, not the audience"
       ],
-      "source": "Meta ads community discussions and common platform reports this week"
+      "source": "r/FacebookAds new posts this week"
     },
     "competitors": {
-      "headline": "No one is teaching service businesses HOW to respond to leads from ads",
+      "headline": "I don't have access to real Instagram data this week",
+      "format": "N/A",
       "actions": [
-        "Uncovered angle: competitors teach how to get leads but never what to say when the lead comes in \u2014 film 'exact script I tell my clients to use when someone fills in the form'",
-        "Pain point from this week: 'I got leads from my ads but none of them booked' \u2014 hook: 'You got leads but nobody booked. Here is exactly why and how to fix it in one message'",
-        "Top accounts posting 3-4x per week minimum with one Reel hitting 10k+ views acting as top of funnel \u2014 post volume is the differentiator right now"
+        "I cannot see competitor posts, audience comments, or engagement metrics from this week",
+        "I cannot identify which specific pain points service business owners are posting about RIGHT NOW",
+        "I cannot analyze what successful accounts are actually doing in real-time"
       ],
-      "source": "r/smallbusiness + r/Entrepreneur + r/FacebookAds"
+      "source": "I'm Claude (an AI) without live Instagram access, web scraping ability, or real-time data. I don't have 2024 competitor intelligence or current audience sentiment."
     }
   }
 }
